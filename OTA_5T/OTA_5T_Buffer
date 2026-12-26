@@ -2,10 +2,12 @@
 
 VDD vdd 0 DC 5
 VSS vss 0 DC 0
-VB vb 0 DC 2
 VIN vin 0 DC 3
+Ibias vdd vb DC 10m
 
+Rload vout vss 1Meg
 
+Mb vb vb vss vss NMOS W=2u L=1u
 M0 vp vb vss vss NMOS W=2u L=1u
 M1 vx vin vp vss NMOS W=2u L=1u
 M2 vout vout vp vss NMOS W=2u L=1u
@@ -16,8 +18,6 @@ M4 vout vx vdd vdd PMOS W=2u L=1u
 .model PMOS PMOS (LEVEL=1 VTO=-1.5 KP=0.01 LAMBDA=0.01)
 
 .control
-op
-print v(vin) v(vout) v(vp) v(vx)
 dc vin 0 5 0.01
 plot v(vout) v(vin)
 .endc
