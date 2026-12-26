@@ -1,0 +1,17 @@
+* Connventional 5-Transistor OTA
+
+.subckt OTA_5T vinp vinn vout vdd vss Ibias=10m
+
+Iref vdd vb DC {Ibias}
+
+Mb vb vb vss vss NMOS W=2u L=1u
+M0 vp vb vss vss NMOS W=2u L=1u
+M1 vx vinp vp vss NMOS W=2u L=1u
+M2 vout vinn vp vss NMOS W=2u L=1u
+M3 vx vx vdd vdd PMOS W=2u L=1u
+M4 vout vx vdd vdd PMOS W=2u L=1u
+
+.model NMOS NMOS (LEVEL=1 VTO=1.5 KP=0.01 LAMBDA=0.01)
+.model PMOS PMOS (LEVEL=1 VTO=-1.5 KP=0.01 LAMBDA=0.01)
+
+.ends OTA_5T
