@@ -1,0 +1,8 @@
+* RC Low-Pass Filter
+
+Vin vin 0 DC 0 AC 1 
+
+R1 vin out 1k
+C1 out 0 100n
+
+.end
