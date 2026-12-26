@@ -1,0 +1,35 @@
+* Conventional Bandgap Reference
+
+.include "OTA_10T.lib"
+
+.param R0=73.9k
+.param RPTAT=5.36k
+.param N=8
+
+VDD vdd 0 DC 5
+VSS vss 0 DC -2
+
+XOTA va vb vref vdd vss OTA_10T Ibias=500u
+
+R0L vref va {R0}
+R0R vref vb {R0}
+RPT vb ve2 {RPTAT}
+
+Q1 va va 0 QBG
+Q2 ve2 ve2 0 QBG {N}
+
+.model QBG NPN (IS=1e-15 BF=1000 NF=1 XTI=2.5 EG=1.12)
+
+.control
+op
+echo "Bandgap Reference Voltage (V):" $&v(vref)
+
+dc temp -40 125 1
+plot v(vref)
+
+set temp=27
+dc VDD 5 0 -0.01
+plot v(vref)
+.endc
+
+.end
