@@ -1,0 +1,24 @@
+* Beta-Multiplier - Create supply-rejetion current
+
+VDD vdd 0 DC 5
+VSS vss 0 DC 0 
+.param K=5
+
+M1 vbN vbN vss vss NMOS W=1u L=1u
+M2 vbP vbN vx vss NMOS W={K*1u} L=1u
+M3 vbN vbP vdd vdd PMOS W=1u L=1u
+M4 vbP vbP vdd vdd PMOS W=1u L=1u
+R1 vx vss 100
+
+.model NMOS NMOS (LEVEL=1 VT0=1.5 KP=0.02 LAMBDA=0.001)
+.model PMOS PMOS (LEVEL=1 VTO=-1.5 KP=0.02 LAMBDA=0.001)
+
+.control
+op
+echo "Resistor currennt (A):" $&@R1[i]
+
+dc vdd 5 0 -0.01
+plot v(vx,vss)/100
+.endc
+
+.end
