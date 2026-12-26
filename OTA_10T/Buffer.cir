@@ -1,0 +1,18 @@
+* OTA Buffer
+
+.include "OTA_10T.lib"
+
+VDD vdd 0 DC 5
+VSS vss 0 DC 0
+VIN vin 0 DC 3
+
+X1 vin vout vout vdd vss OTA_10T Ibias=10m
+
+Rload vout vss 1Meg
+
+.control
+dc VIN 0 5 0.01
+plot v(vout) v(vin)
+.endc
+
+.end
