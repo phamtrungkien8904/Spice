@@ -5,15 +5,16 @@
 .param R0=73.9k
 .param RPTAT=5.36k
 .param N=8
+.param TCR=100e-6
 
 VDD vdd 0 DC 5
 VSS vss 0 DC -2
 
 XOTA va vb vref vdd vss OTA_10T Ibias=500u
 
-R0L vref va {R0}
-R0R vref vb {R0}
-RPT vb ve2 {RPTAT}
+R0L vref va {R0} TC1={TCR}
+R0R vref vb {R0} TC1={TCR}
+RPT vb ve2 {RPTAT} TC1={TCR}
 
 Q1 va va 0 QBG
 Q2 ve2 ve2 0 QBG {N}
