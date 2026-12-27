@@ -1,8 +1,6 @@
 * 10-Transistor OTA
 
-.subckt OTA_10T vinp vinn vout vdd vss Ibias=10m
-
-Iref vdd vbias DC {Ibias}
+.subckt OTA_10T vinp vinn vout vdd vss vbias
 
 Mb vbias vbias vss vss NMOS W=1u L=1u M=2
 M0 vP vbias vss vss NMOS W=1u L=1u M=4
@@ -15,7 +13,7 @@ M6 vout vB vdd vdd PMOS W=2.5u L=1u M=4
 M7 vX vX vss vss NMOS W=1u L=5u M=2
 M8 vout vX vss vss NMOS W=1u L=5u M=2 
 
-.model NMOS NMOS (LEVEL=1 VTO=1.5 KP=0.02 LAMBDA=0.01)
-.model PMOS PMOS (LEVEL=1 VTO=-1.5 KP=0.01 LAMBDA=0.01)
+.model NMOS NMOS (LEVEL=1 VTO=0.45 KP=180u LAMBDA=0.02 GAMMA=0.4 PHI=0.7 TOX=5.8n)
+.model PMOS PMOS (LEVEL=1 VTO=-0.4 KP=62u LAMBDA=0.02 GAMMA=0.4 PHI=0.7 TOX=5.8n)
 
 .ends OTA_10T

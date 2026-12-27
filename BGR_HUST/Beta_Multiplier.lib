@@ -1,0 +1,20 @@
+* Beta-Multiplier - Create supply-rejetion current
+
+.subckt Beta_Multiplier vbiasN vbiasP vdd vss
+ 
+
+RPTAT vX vss 76.8k
+R0 vdd vA 1.46Meg
+M1 vbN vbN vss vss NMOS W=1.5u L=2u M=2
+M2 vbP vbP vdd vdd PMOS W=6u L=2u M=2
+M3 vbP vbN vX vss NMOS W=1.5u L=2u M=8
+M4 vbN vbP vdd vdd PMOS W=6u L=2u M=2
+MS1 vA vbN vss vss NMOS W=1.5u L=2u M=6
+MS3 vbP vA vbN vss NMOS W=1.5u L=2u M=8
+MB1 vbiasP vbP vdd vdd PMOS W=6u L=2u M=2
+MB2 vbiasN vbP vdd vdd PMOS W=6u L=2u M=2
+
+.model NMOS NMOS (LEVEL=1 VTO=0.45 KP=180u LAMBDA=0.02 GAMMA=0.4 PHI=0.7 TOX=5.8n)
+.model PMOS PMOS (LEVEL=1 VTO=-0.4 KP=62u LAMBDA=0.02 GAMMA=0.4 PHI=0.7 TOX=5.6n)
+
+.ends Beta_Multiplier
