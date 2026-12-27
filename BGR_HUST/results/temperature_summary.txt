@@ -1,0 +1,5 @@
+Temperature sweep: -50 to 125 C
+vref_27 = 8.005986e-01
+vref_max = 8.006716e-01
+vref_min = 7.991906e-01
+Temperature coefficient (ppm/C): 10.5701

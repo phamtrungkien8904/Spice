@@ -12,14 +12,33 @@ XBGR vdd vss vref BGR
 .options TNOM=27 ITL1=500 ITL2=500 RSHUNT=1e12
 
 .control
+shell mkdir -p results
+set wr_singlescale
+set wr_vecnames
+
 op
 print v(xbgr.vprbg) v(xbgr.vrefu) v(vref) v(xbgr.va) v(xbgr.vb) v(xbgr.e2) v(xbgr.vg_bg) v(xbgr.vg_out) v(xbgr.vg_st) v(xbgr.ibias_n) v(xbgr.ibias_p)
+print v(xbgr.vprbg) v(xbgr.vrefu) v(vref) v(xbgr.va) v(xbgr.vb) v(xbgr.e2) v(xbgr.vg_bg) v(xbgr.vg_out) v(xbgr.vg_st) v(xbgr.ibias_n) v(xbgr.ibias_p) > results/operating_point.txt
 dc temp -50 125 1
+
+* Temperature coefficient (box method, normalized to VREF at 27 C)
+meas dc vref_27 find v(vref) at=27
+let vref_max = vecmax(v(vref))
+let vref_min = vecmin(v(vref))
+let ppm = 1e6*(vref_max-vref_min)/(vref_27*(125-(-50)))
+print vref_max vref_min
+echo "Temperature coefficient (ppm/C):" $&ppm
+echo "Temperature sweep: -50 to 125 C" > results/temperature_summary.txt
+print vref_27 vref_max vref_min >> results/temperature_summary.txt
+echo "Temperature coefficient (ppm/C):" $&ppm >> results/temperature_summary.txt
+wrdata results/temperature_sweep.dat v(vref)
 
 plot v(vref)
 
 set temp=27
 dc VDD 2.5 0 -0.01
+wrdata results/supply_sweep.dat v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
+shell python3 plot_results.py
 plot v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
 .endc
 

@@ -1,0 +1,11 @@
+v(xbgr.vprbg) = 1.161748e+00
+v(xbgr.vrefu) = 1.167463e+00
+v(vref) = 8.005986e-01
+v(xbgr.va) = 7.193331e-01
+v(xbgr.vb) = 7.192461e-01
+v(xbgr.e2) = 6.642908e-01
+v(xbgr.vg_bg) = 1.460146e+00
+v(xbgr.vg_out) = 1.545618e+00
+v(xbgr.vg_st) = 1.598670e-03
+v(xbgr.ibias_n) = 5.082548e-01
+v(xbgr.ibias_p) = 5.816953e-01
