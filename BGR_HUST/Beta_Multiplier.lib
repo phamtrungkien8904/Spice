@@ -2,9 +2,10 @@
 
 .subckt Beta_Multiplier vbiasN vbiasP vdd vss
  
+.param TCR=100u 
 
-RPTAT vX vss 76.8k
-R0 vdd vA 1.46Meg
+RPTAT vX vss 76.8k TC1={TCR} TC2=0
+R0 vdd vA 1.4592Meg TC1={TCR} TC2=0
 M1 vbN vbN vss vss NMOS W=1.5u L=2u M=2
 M2 vbP vbP vdd vdd PMOS W=6u L=2u M=2
 M3 vbP vbN vX vss NMOS W=1.5u L=2u M=8
