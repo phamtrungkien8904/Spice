@@ -1,0 +1,12 @@
+* gpdk090_nwdio — GPDK090 v4.6, supplied Spectre model translation.
+* X A K model area=... pj=... (m², m). Sidewall density mapped to native PJ; nonlinear temperature flags omitted; series R retained.
+.model gpdk090_nwdio_junction D (
++ LEVEL=1 IS=8.54572713643e-06 N=1.25 BV=14.38 IBV=0.01
++ NS=1.25 JSW=3.05847076462e-11 CJO=0.000107583333333 VJ=0.8122 M=0.4897
++ CJP=4.45833333333e-10 PHP=0.8122 MJSW=0.2822 EG=1.17 XTI=3
++ TBV1=0.00088 TNOM=25 FC=0
++ )
+.subckt gpdk090_nwdio A K area=7.5e-08 pj=0.0011
+Rser A J { 1.008e-07/area } TC1=0.00204
+D1 J K gpdk090_nwdio_junction area={area} pj={pj}
+.ends gpdk090_nwdio

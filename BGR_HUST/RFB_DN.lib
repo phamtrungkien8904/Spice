@@ -1,0 +1,8 @@
+* GPDK090 R_FB2 — reconstructed from saved Virtuoso cell metadata.
+* Active device: gpdk090_resnsppoly. Rtotal=400k from existing BGR netlist.
+* One series symbol; stored W=500n and L=250u give nominal R=400k.
+* Requires GPDK090_models/GPDK090_NN.lib included by the top-level circuit.
+
+.subckt RFB_DN IN OUT B RVAL=400k W=500n
+XR1 IN OUT B gpdk090_resnsppoly L={RVAL*W/400} W={W}
+.ends RFB_DN

@@ -1,0 +1,9 @@
+* gpdk090_npn — GPDK090 v4.6, supplied Spectre model translation.
+* Q C B E model AREA; nominal mismatch off; unknown temperature defaults use ngspice.
+.model gpdk090_npn NPN (
++ IS=4.88755622189e-16 VAF=52.1739130435 BF=149.925037481 ISE=4.7976011994e-16 BR=8.99550224888
++ NC=2 IKR=0.001 RC=10 VJE=0.7 RB=1000
++ RE=1 VAR=4.34782608696 CJC=4.16666666667e-14 FC=0.5 CJE=5.83333333333e-14
++ KF=1e-16 IKF=0.0005 TR=1.33333333333e-10 TF=6.66666666667e-12 ITF=0.03
++ VTF=1 XTF=2
++ )

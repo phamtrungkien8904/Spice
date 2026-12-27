@@ -1,0 +1,10 @@
+* gpdk090_ressppoly — GPDK090 v4.6, supplied Spectre model translation.
+* R P N model L= W= (DC); optional X P N B model L= W= with approximate substrate capacitance. TC1C is capacitance TC, not resistance TC.
+.model gpdk090_ressppoly R (
++ RSH=8 TC1=0 TC2=0
++ )
+.subckt gpdk090_ressppoly PLUS MINUS B L=0.6u W=0.6u
+R1 PLUS MINUS gpdk090_ressppoly L={L} W={W}
+C1 PLUS B {0.5*1.33e-3*L*W+3.15e-10*(L+W)} TC1=9.26e-4
+C2 MINUS B {0.5*1.33e-3*L*W+3.15e-10*(L+W)} TC1=9.26e-4
+.ends gpdk090_ressppoly

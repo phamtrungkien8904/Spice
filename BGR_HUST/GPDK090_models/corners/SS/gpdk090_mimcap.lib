@@ -1,0 +1,6 @@
+* gpdk090_mimcap — GPDK090 v4.6, supplied Spectre model translation.
+* X P M model area=... perim=... (m², m), series resistance retained; mismatch off.
+.subckt gpdk090_mimcap P M area=1 perim=1
+Rser J M 1
+C1 P J { 1.1*1e-3*area+1e-10*perim } TC1=-13u TC2=-8n
+.ends gpdk090_mimcap

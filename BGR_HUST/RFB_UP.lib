@@ -1,0 +1,12 @@
+* GPDK090 R_FB1 — reconstructed from saved Virtuoso cell metadata.
+* Active device: gpdk090_resnsppoly. Rtotal=183.2k from existing BGR netlist.
+* Four series symbols visible; exact individual values not recoverable from OA.
+* Default equal split is a DC-equivalent placeholder, not extracted layout.
+* Requires GPDK090_models/GPDK090_NN.lib included by the top-level circuit.
+
+.subckt RFB_UP IN OUT B RVAL=183.2k W=500n F1=0.25 F2=0.25 F3=0.25
+XR1 IN N1 B gpdk090_resnsppoly L={RVAL*W/400*F1} W={W}
+XR2 N1 N2 B gpdk090_resnsppoly L={RVAL*W/400*F2} W={W}
+XR3 N2 N3 B gpdk090_resnsppoly L={RVAL*W/400*F3} W={W}
+XR4 N3 OUT B gpdk090_resnsppoly L={RVAL*W/400*(1-F1-F2-F3)} W={W}
+.ends RFB_UP

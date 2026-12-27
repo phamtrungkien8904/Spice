@@ -1,0 +1,17 @@
+* gpdk090_resnsndiff — GPDK090 v4.6, supplied Spectre model translation.
+* Four behavioral segments and five junctions follow resd_va topology; no equivalent white-noise contribution. Requires gpdk090_ndio.lib for X use.
+.model gpdk090_resnsndiff R (
++ RSH=100 TC1=0.00132 TC2=5.53e-07 TNOM=25
++ )
+.subckt gpdk090_resnsndiff PLUS MINUS B L=1u W=1u
+.param R0={ 100*L/(4*(W-0.011u)) }
+B0 PLUS J1 I={V(PLUS,J1)/(R0*(1+1.32e-3*(temper-25)+5.53e-7*(temper-25)^2)*(1+2.99e-4*abs(V(PLUS,MINUS))+5.56e-5*V(PLUS,MINUS)^2))}
+B1 J1 J2 I={V(J1,J2)/(R0*(1+1.32e-3*(temper-25)+5.53e-7*(temper-25)^2)*(1+2.99e-4*abs(V(PLUS,MINUS))+5.56e-5*V(PLUS,MINUS)^2))}
+B2 J2 J3 I={V(J2,J3)/(R0*(1+1.32e-3*(temper-25)+5.53e-7*(temper-25)^2)*(1+2.99e-4*abs(V(PLUS,MINUS))+5.56e-5*V(PLUS,MINUS)^2))}
+B3 J3 MINUS I={V(J3,MINUS)/(R0*(1+1.32e-3*(temper-25)+5.53e-7*(temper-25)^2)*(1+2.99e-4*abs(V(PLUS,MINUS))+5.56e-5*V(PLUS,MINUS)^2))}
+XJ0 B PLUS gpdk090_ndio area={(W-0.011u)*L/5} pj={W-0.011u+2*L/5}
+XJ1 B J1 gpdk090_ndio area={(W-0.011u)*L/5} pj={2*L/5}
+XJ2 B J2 gpdk090_ndio area={(W-0.011u)*L/5} pj={2*L/5}
+XJ3 B J3 gpdk090_ndio area={(W-0.011u)*L/5} pj={2*L/5}
+XJ4 B MINUS gpdk090_ndio area={(W-0.011u)*L/5} pj={W-0.011u+2*L/5}
+.ends gpdk090_resnsndiff

@@ -1,0 +1,5 @@
+* gpdk090_resnwoxide — GPDK090 v4.6, supplied Spectre model translation.
+* R P N model L= W=, DC sheet-resistance approximation; well junction parasitics omitted.
+.model gpdk090_resnwoxide R (
++ RSH=400 TC1=0.003 TC2=-2e-06
++ )

@@ -1,0 +1,10 @@
+* s1v_ckt_nch — GPDK090 v4.6, supplied Spectre model translation.
+* Optional MOSCAP gate-leakage wrapper; source formulas translated using corresponding MOS corner constants.
+.subckt s1v_ckt_nch n11 n2 n33 n4 L=0.1u W=10u multi=1 factor=1 nrd={1.4e-07/factor/W} nrs={1.4e-07/factor/W}
+.param tox_ratio=1.78186762097e+17
+MAIN n1 n2 n3 n4 gpdk090_nmoscap1v W={W} L={L} NRD={nrd} NRS={nrs} M={multi}
+BDF1 n2 n1 I={w*0.6*(2.5e-08)*4.97232*tox_ratio*v(n2,n1)*v(n2,n3)*exp(-4.85669e11*(2.563e-09)*(0.43-0.054*v(n2,n3))*(1.0+0.075*v(n2,n3)))}
+BDF2 n2 n3 I={w*0.6*(2.5e-08)*4.97232*tox_ratio*v(n2,n3)*sqrt( (v(n2,n3) - 0.026*log(4.0e20 / (3e+19)))*(v(n2,n3) - 0.026*log(4.0e20 / (3e+19))) + 1.0e-4 )*exp(-4.85669e11*(2.563e-09)*(0.43-0.054*sqrt( (v(n2,n3) - 0.026*log(4.0e20 / (3e+19)))*(v(n2,n3) - 0.026*log(4.0e20 / (3e+19))) + 1.0e-4 ))*(1.0+0.075*sqrt( (v(n2,n3) - 0.026*log(4.0e20 / (3e+19)))*(v(n2,n3) - 0.026*log(4.0e20 / (3e+19))) + 1.0e-4 )))}
+rdn n1 n11 {6.8 *nrd/multi}
+rsn n3 n33 {6.8 *nrs/multi}
+.ends s1v_ckt_nch

@@ -1,0 +1,26 @@
+* TESTBENCH — BGR DC operating point, temperature sweep and supply sweep
+
+.include "GPDK090_models/GPDK090_NN.lib"
+.include "BGR.lib"
+
+.param VSUP=2
+VDD vdd 0 DC {VSUP}
+VSS vss 0 DC 0
+
+XBGR vdd vss vref BGR
+
+.options TNOM=27 ITL1=500 ITL2=500 RSHUNT=1e12
+
+.control
+op
+print v(xbgr.vprbg) v(xbgr.vrefu) v(vref) v(xbgr.va) v(xbgr.vb) v(xbgr.e2) v(xbgr.vg_bg) v(xbgr.vg_out) v(xbgr.vg_st) v(xbgr.ibias_n) v(xbgr.ibias_p)
+dc temp -50 125 1
+
+plot v(vref)
+
+set temp=27
+dc VDD 2.5 0 -0.01
+plot v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
+.endc
+
+.end

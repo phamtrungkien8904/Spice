@@ -1,0 +1,12 @@
+* gpdk090_pdio_hvt — GPDK090 v4.6, supplied Spectre model translation.
+* X A K model area=... pj=... (m², m). Sidewall density mapped to native PJ; nonlinear temperature flags omitted; series R retained.
+.model gpdk090_pdio_hvt_junction D (
++ LEVEL=1 IS=8e-07 N=1.13 BV=8.2 IBV=0.03
++ NS=1.13 JSW=1.055e-12 CJO=0.001469162 VJ=0.8465904 M=0.4107588
++ CJP=9.358381e-11 PHP=0.8465904 MJSW=0.1813912 EG=1.17 XTI=3
++ TBV1=0.000845 TNOM=25 FC=0
++ )
+.subckt gpdk090_pdio_hvt A K area=7.5e-08 pj=0.0011
+Rser A J { 1.101e-07/area } TC1=0.00289
+D1 J K gpdk090_pdio_hvt_junction area={area} pj={pj}
+.ends gpdk090_pdio_hvt

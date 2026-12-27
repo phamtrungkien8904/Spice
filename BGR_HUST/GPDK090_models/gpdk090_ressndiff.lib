@@ -1,0 +1,8 @@
+* gpdk090_ressndiff — GPDK090 v4.6, supplied Spectre model translation.
+* DC sheet-resistance approximation for Spectre rdiff; body junctions, nonlinear V/T effects and extra noise not matched.
+.model gpdk090_ressndiff R (
++ RSH=10
++ )
+.subckt gpdk090_ressndiff PLUS MINUS B L=0.6u W=0.6u
+R1 PLUS MINUS gpdk090_ressndiff L={L} W={W}
+.ends gpdk090_ressndiff

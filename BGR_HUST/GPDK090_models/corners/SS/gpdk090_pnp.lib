@@ -1,0 +1,9 @@
+* gpdk090_pnp — GPDK090 v4.6, supplied Spectre model translation.
+* Q C B E model AREA; nominal mismatch off; unknown temperature defaults use ngspice.
+.model gpdk090_pnp PNP (
++ IS=2.18776e-16 VAF=34.5 BF=23.345 ISE=4.002e-15 BR=4.002
++ NC=2 IKR=0.001 RC=10 KF=1e-16 RB=1000
++ RE=1 VAR=5.75 CJC=6e-14 FC=0.5 CJE=8.4e-14
++ IKF=0.0005 TR=3e-10 TF=9.75e-11 ITF=0.03 VTF=1
++ XTF=2
++ )

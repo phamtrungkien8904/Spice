@@ -1,0 +1,6 @@
+* gpdk090_nmos1v_iso — GPDK090 v4.6, supplied Spectre model translation.
+* X D G S B NW model; original AS*AD diode area expression retained; depends on gpdk090_nmos1v and gpdk090_nwdio.
+.subckt gpdk090_nmos1v_iso D G S B NW W=120n L=100n AS=69.6f AD=69.6f PS=1.04u PD=1.04u multi=1
+M1 D G S B gpdk090_nmos1v W={W} L={L} AS={AS} AD={AD} PS={PS} PD={PD} M={multi}
+X1 B NW gpdk090_nwdio area={AS*AD} pj={PS+PD}
+.ends gpdk090_nmos1v_iso

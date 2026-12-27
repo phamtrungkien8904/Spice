@@ -1,0 +1,51 @@
+* BGR_HUST reusable bandgap reference
+* Pins: VDD VSS VREF
+* All top-level resistors use GPDK090 resnsppoly (RSH=400, resistance TC=0).
+* RF geometry is a DC-equivalent approximation. Bias-generator resistors unchanged.
+* Include a GPDK090 model master in the testbench before BGR.lib.
+
+.include "Beta_Multiplier.lib"
+.include "Folded_Cascode.lib"
+.include "OTA_10T.lib"
+.include "R_PTAT.lib"
+.include "RFB_UP.lib"
+.include "RFB_DN.lib"
+
+.subckt BGR vdd vss vref
+
+* Bias generator (IBIAS_N and IBIAS_P are sourced currents)
+XBIAS ibias_n ibias_p vdd vss Beta_Multiplier
+
+* BGR startup block (values transcribed from original schematic image)
+R0 vdd vg_st gpdk090_resnsppoly L=1.1m W=250n
+MS0 vg_st vprbg vss vss gpdk090_nmos2v W=5u L=2u M=2
+MS1 vg_bg vg_st vss vss gpdk090_nmos2v W=5u L=2u M=2
+
+* Primary bandgap loop
+XFC va vb vg_bg vdd vss ibias_p Folded_Cascode
+MBGR vprbg vg_bg vdd vdd gpdk090_pmos2v W=5u L=2u M=4
+CBG vg_bg vprbg 156.75f
+
+R1 vprbg va gpdk090_resnsppoly L=168.75u W=500n
+R2 vprbg vb gpdk090_resnsppoly L=168.75u W=500n
+* PTAT resistance defined in R_PTAT.lib.
+XRPTAT va e2 vdd R_PTAT
+
+* PNPs: C B E model [area ratio=8, not extracted]; nominal PDK model.
+Q1 vss vss vb gpdk090_vpnp5 AREA=1
+Q2 vss vss e2 gpdk090_vpnp5 AREA=8
+* Filter on the primary reference (MOS capacitors approximated as linear C)
+R3 vprbg vfilt gpdk090_resnsppoly L=200u W=250n
+CFILT vfilt vss 104f
+
+* Output amplifier and PMOS pass transistor; compensation C approximated
+XOTA vrefu vfilt vg_out vdd vss ibias_n OTA_10T
+M0 vrefu vg_out vdd vdd gpdk090_pmos2v W=5u L=2u M=6
+RF vg_out vcomp gpdk090_resnsppoly L=10u W=250n
+CF vcomp vrefu 231f
+
+* Resistive output divider (values defined in RFB_UP.lib and RFB_DN.lib)
+XRFB1 vrefu vref vdd RFB_UP
+XRFB2 vref vss vdd RFB_DN
+
+.ends BGR
