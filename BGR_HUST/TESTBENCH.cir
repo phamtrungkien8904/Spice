@@ -13,6 +13,13 @@ XBGR vdd vss vref BGR
 
 .control
 shell mkdir -p results
+set hcopydevtype=svg
+* CSS color values work in both SVG and the ngspice plot window.
+set color0=white
+set color1=black
+set color2="#1f77b4"
+set color3="#ff7f0e"
+set color4="#2ca02c"
 set wr_singlescale
 set wr_vecnames
 
@@ -32,13 +39,14 @@ echo "Temperature sweep: -50 to 125 C" > results/temperature_summary.txt
 print vref_27 vref_max vref_min >> results/temperature_summary.txt
 echo "Temperature coefficient (ppm/C):" $&ppm >> results/temperature_summary.txt
 wrdata results/temperature_sweep.dat v(vref)
+hardcopy results/temperature_sweep.svg v(vref)
 
 plot v(vref)
 
 set temp=27
 dc VDD 2.5 0 -0.01
 wrdata results/supply_sweep.dat v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
-shell python3 plot_results.py
+hardcopy results/supply_sweep.svg v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
 plot v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
 .endc
 
