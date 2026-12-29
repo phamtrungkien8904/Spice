@@ -1,0 +1,21 @@
+* CMOS Inverter (NOT Gate)
+Vin in 0 DC 0 AC 1 PULSE(0 5 0 1p 1p 100p 200p) 
+VDD vdd 0 DC 5
+VSS vss 0 DC 0 
+R in inx 1k
+
+MN out inx vss vss NMOS W=1u L=1u
+MP out inx vdd vdd PMOS W=1u L=1u
+.model NMOS NMOS(LEVEL=1 VTO=0.5 KP=0.02 lambda=0.01 TOX=10n CGS0=200p CGD0=200p CBD=2f CBS=2f)
+.model PMOS PMOS(LEVEL=1 VTO=-0.5 KP=0.02 lambda=0.01 TOX=10n CGS0=200p CGD0=200p CBD=2f CBS=2f)
+
+.control 
+dc Vin 0 5 0.01
+plot v(out)
+
+tran 1p 200p
+plot v(in) v(out)
+
+.endc
+
+.end

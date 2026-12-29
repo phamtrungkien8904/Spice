@@ -44,7 +44,7 @@ hardcopy results/temperature_sweep.svg v(vref)
 plot v(vref)
 
 set temp=27
-dc VDD 2.5 0 -0.01
+dc VDD 2 0 -0.01
 wrdata results/supply_sweep.dat v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
 hardcopy results/supply_sweep.svg v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
 plot v(xbgr.vprbg) v(xbgr.vrefu) v(vref)
