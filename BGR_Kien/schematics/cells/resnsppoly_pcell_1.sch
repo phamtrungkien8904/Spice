@@ -1,0 +1,112 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {}
+V {}
+S {}
+E {}
+T {resnsppoly pcell 1} -35 -105 0 0 0.63 0.63 {layer=4}
+T {Non-salicided P-poly segments  ·  GPDK090} -35 -65 0 0 0.26 0.26 {layer=13}
+C {devices/iopin.sym} 95 -15 0 0 {name=p1 lab=B}
+N 95 -15 65 -15 {}
+C {devices/iopin.sym} 295 -15 0 0 {name=p2 lab=MINUS}
+N 295 -15 265 -15 {}
+C {devices/iopin.sym} 495 -15 0 0 {name=p3 lab=PLUS}
+N 495 -15 465 -15 {}
+T {Parameters passed by the parent symbol} 45 57 0 0 0.23 0.23 {layer=13}
+C {schematics/support/oa_segment.sym} 155 185 0 0 {name=XR0 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 330 185 0 0 {name=XR1 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 505 185 0 0 {name=XR2 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 680 185 0 0 {name=XR3 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 855 185 0 0 {name=XR4 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1030 185 0 0 {name=XR5 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1205 185 0 0 {name=XR6 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1380 185 0 0 {name=XR7 l=segL w=segW}
+N 115 185 80 185 {}
+C {devices/lab_pin.sym} 80 185 0 0 {name=l4 lab=PLUS}
+N 1420 185 1455 185 {}
+C {devices/lab_pin.sym} 1455 185 0 1 {name=l5 lab=n8}
+N 155 215 155 250 {}
+C {devices/lab_pin.sym} 155 250 0 0 {name=l6 lab=B}
+N 330 215 330 250 {}
+C {devices/lab_pin.sym} 330 250 0 0 {name=l7 lab=B}
+N 505 215 505 250 {}
+C {devices/lab_pin.sym} 505 250 0 0 {name=l8 lab=B}
+N 680 215 680 250 {}
+C {devices/lab_pin.sym} 680 250 0 0 {name=l9 lab=B}
+N 855 215 855 250 {}
+C {devices/lab_pin.sym} 855 250 0 0 {name=l10 lab=B}
+N 1030 215 1030 250 {}
+C {devices/lab_pin.sym} 1030 250 0 0 {name=l11 lab=B}
+N 1205 215 1205 250 {}
+C {devices/lab_pin.sym} 1205 250 0 0 {name=l12 lab=B}
+N 1380 215 1380 250 {}
+C {devices/lab_pin.sym} 1380 250 0 0 {name=l13 lab=B}
+N 195 185 290 185 {}
+N 370 185 465 185 {}
+N 545 185 640 185 {}
+N 720 185 815 185 {}
+N 895 185 990 185 {}
+N 1070 185 1165 185 {}
+N 1245 185 1340 185 {}
+C {schematics/support/oa_segment.sym} 155 335 0 0 {name=XR8 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 330 335 0 0 {name=XR9 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 505 335 0 0 {name=XR10 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 680 335 0 0 {name=XR11 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 855 335 0 0 {name=XR12 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1030 335 0 0 {name=XR13 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1205 335 0 0 {name=XR14 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1380 335 0 0 {name=XR15 l=segL w=segW}
+N 115 335 80 335 {}
+C {devices/lab_pin.sym} 80 335 0 0 {name=l14 lab=n8}
+N 1420 335 1455 335 {}
+C {devices/lab_pin.sym} 1455 335 0 1 {name=l15 lab=n16}
+N 155 365 155 400 {}
+C {devices/lab_pin.sym} 155 400 0 0 {name=l16 lab=B}
+N 330 365 330 400 {}
+C {devices/lab_pin.sym} 330 400 0 0 {name=l17 lab=B}
+N 505 365 505 400 {}
+C {devices/lab_pin.sym} 505 400 0 0 {name=l18 lab=B}
+N 680 365 680 400 {}
+C {devices/lab_pin.sym} 680 400 0 0 {name=l19 lab=B}
+N 855 365 855 400 {}
+C {devices/lab_pin.sym} 855 400 0 0 {name=l20 lab=B}
+N 1030 365 1030 400 {}
+C {devices/lab_pin.sym} 1030 400 0 0 {name=l21 lab=B}
+N 1205 365 1205 400 {}
+C {devices/lab_pin.sym} 1205 400 0 0 {name=l22 lab=B}
+N 1380 365 1380 400 {}
+C {devices/lab_pin.sym} 1380 400 0 0 {name=l23 lab=B}
+N 195 335 290 335 {}
+N 370 335 465 335 {}
+N 545 335 640 335 {}
+N 720 335 815 335 {}
+N 895 335 990 335 {}
+N 1070 335 1165 335 {}
+N 1245 335 1340 335 {}
+C {schematics/support/oa_segment.sym} 155 485 0 0 {name=XR16 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 330 485 0 0 {name=XR17 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 505 485 0 0 {name=XR18 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 680 485 0 0 {name=XR19 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 855 485 0 0 {name=XR20 l=segL w=segW}
+C {schematics/support/oa_segment.sym} 1030 485 0 0 {name=XR21 l=segL w=segW}
+N 115 485 80 485 {}
+C {devices/lab_pin.sym} 80 485 0 0 {name=l24 lab=n16}
+N 1070 485 1105 485 {}
+C {devices/lab_pin.sym} 1105 485 0 1 {name=l25 lab=MINUS}
+N 155 515 155 550 {}
+C {devices/lab_pin.sym} 155 550 0 0 {name=l26 lab=B}
+N 330 515 330 550 {}
+C {devices/lab_pin.sym} 330 550 0 0 {name=l27 lab=B}
+N 505 515 505 550 {}
+C {devices/lab_pin.sym} 505 550 0 0 {name=l28 lab=B}
+N 680 515 680 550 {}
+C {devices/lab_pin.sym} 680 550 0 0 {name=l29 lab=B}
+N 855 515 855 550 {}
+C {devices/lab_pin.sym} 855 550 0 0 {name=l30 lab=B}
+N 1030 515 1030 550 {}
+C {devices/lab_pin.sym} 1030 550 0 0 {name=l31 lab=B}
+N 195 485 290 485 {}
+N 370 485 465 485 {}
+N 545 485 640 485 {}
+N 720 485 815 485 {}
+N 895 485 990 485 {}

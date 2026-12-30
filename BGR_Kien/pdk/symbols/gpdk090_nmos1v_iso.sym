@@ -1,0 +1,22 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=primitive format="@name @pinlist gpdk090_nmos1v_iso W=@w L=@l AS=@as AD=@ad PS=@ps PD=@pd multi=@multi" template="name=X1 w=120n l=100n as=69.6f ad=69.6f ps=1.04u pd=1.04u multi=1"}
+V {}
+S {}
+E {}
+L 4 20 -15 40 -15 {}
+L 4 40 -15 40 -30 {}
+L 4 20 15 20 -15 {}
+L 4 30 10 40 15 {}
+L 4 40 15 30 20 {}
+L 4 0 -0 15 -0 {}
+L 4 15 -15 15 15 {}
+L 4 20 -0 40 -0 {}
+L 4 20 15 40 15 {}
+L 4 40 15 40 30 {}
+B 5 37.5 -32.5 42.5 -27.5 {name=D dir=inout sim_pinnumber=1}
+B 5 -2.5 -2.5 2.5 2.5 {name=G dir=inout sim_pinnumber=2}
+B 5 37.5 27.5 42.5 32.5 {name=S dir=inout sim_pinnumber=3}
+B 5 37.5 -2.5 42.5 2.5 {name=B dir=inout sim_pinnumber=4}
+B 5 47.5 -22.5 52.5 -17.5 {name=T dir=inout sim_pinnumber=5}
+T {@name} 50 -55 0 0 0.205 0.205 {layer=4}

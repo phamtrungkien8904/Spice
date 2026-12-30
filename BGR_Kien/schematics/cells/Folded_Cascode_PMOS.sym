@@ -1,0 +1,28 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=subcircuit format="@name @pinlist @symname" template="name=X1"}
+V {}
+S {}
+E {}
+T {Folded Cascode} 80 -10 0 0 0.182 0.182 {layer=4}
+L 4 20 30 60 30 {}
+L 4 20 -50 60 -50 {}
+L 4 110 -110 110 -70 {}
+L 4 160 90 160 50 {}
+L 4 160 -110 160 -70 {}
+L 4 60 70 60 -90 {}
+L 4 60 -90 220 -10 {}
+L 4 220 -10 60 70 {}
+L 4 260 -10 220 -10 {}
+T {VINP} 66 30 0 0 0.228 0.228 {layer=4}
+T {VINN} 66 -50 0 0 0.228 0.228 {layer=4}
+T {IBIAS} 110 -64 1 0 0.114 0.114 {layer=4}
+T {VSS} 160 44 1 0 0.114 0.114 {layer=4}
+T {VDD} 160 -64 1 0 0.114 0.114 {layer=4}
+T {VOUT} 214 -10 0 0 0.114 0.114 {layer=4}
+B 5 107.5 -112.5 112.5 -107.5 {name=VBN1 dir=in sim_pinnumber=1}
+B 5 157.5 -112.5 162.5 -107.5 {name=VDD dir=inout sim_pinnumber=2}
+B 5 17.5 -52.5 22.5 -47.5 {name=VINN dir=in sim_pinnumber=3}
+B 5 17.5 27.5 22.5 32.5 {name=VINP dir=in sim_pinnumber=4}
+B 5 257.5 -12.5 262.5 -7.5 {name=VOUT dir=out sim_pinnumber=5}
+B 5 157.5 87.5 162.5 92.5 {name=VSS dir=inout sim_pinnumber=6}

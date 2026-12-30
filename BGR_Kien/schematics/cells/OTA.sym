@@ -1,0 +1,28 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=subcircuit format="@name @pinlist @symname" template="name=X1"}
+V {}
+S {}
+E {}
+T {3 Current Mirror OTA} 50 40 0 0 0.182 0.182 {layer=4}
+L 4 10 80 50 80 {}
+L 4 10 -0 50 -0 {}
+L 4 100 -60 100 -20 {}
+L 4 150 -60 150 -20 {}
+L 4 150 140 150 100 {}
+L 4 50 120 50 -40 {}
+L 4 50 -40 210 40 {}
+L 4 210 40 50 120 {}
+L 4 250 40 210 40 {}
+T {VINP} 56 80 0 0 0.228 0.228 {layer=4}
+T {VINN} 56 -0 0 0 0.228 0.228 {layer=4}
+T {IBIAS} 100 -14 1 0 0.114 0.114 {layer=4}
+T {VDD} 150 -14 1 0 0.114 0.114 {layer=4}
+T {VSS} 150 94 1 0 0.114 0.114 {layer=4}
+T {VOUT} 204 40 0 0 0.114 0.114 {layer=4}
+B 5 97.5 -62.5 102.5 -57.5 {name=IBIAS dir=in sim_pinnumber=1}
+B 5 147.5 -62.5 152.5 -57.5 {name=VDD dir=inout sim_pinnumber=2}
+B 5 7.5 -2.5 12.5 2.5 {name=VINN dir=in sim_pinnumber=3}
+B 5 7.5 77.5 12.5 82.5 {name=VINP dir=in sim_pinnumber=4}
+B 5 247.5 37.5 252.5 42.5 {name=VOUT dir=out sim_pinnumber=5}
+B 5 147.5 137.5 152.5 142.5 {name=VSS dir=inout sim_pinnumber=6}

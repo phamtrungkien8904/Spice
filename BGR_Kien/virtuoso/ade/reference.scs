@@ -1,0 +1,439 @@
+// Generated for: spectre
+// Generated on: Dec 27 23:35:27 2026
+// Design library name: BGR_HUST
+// Design cell name: TEST
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters vsup=2
+include "../../pdk/spectre/gpdk090.scs" section=NN
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_0 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R4 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R3 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R2 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R1 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_0
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_1 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R21 (n21 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R20 (n20 n21 B) gpdk090_resnsppoly l=segL w=segW
+    R19 (n19 n20 B) gpdk090_resnsppoly l=segL w=segW
+    R18 (n18 n19 B) gpdk090_resnsppoly l=segL w=segW
+    R17 (n17 n18 B) gpdk090_resnsppoly l=segL w=segW
+    R16 (n16 n17 B) gpdk090_resnsppoly l=segL w=segW
+    R15 (n15 n16 B) gpdk090_resnsppoly l=segL w=segW
+    R14 (n14 n15 B) gpdk090_resnsppoly l=segL w=segW
+    R13 (n13 n14 B) gpdk090_resnsppoly l=segL w=segW
+    R12 (n12 n13 B) gpdk090_resnsppoly l=segL w=segW
+    R11 (n11 n12 B) gpdk090_resnsppoly l=segL w=segW
+    R10 (n10 n11 B) gpdk090_resnsppoly l=segL w=segW
+    R9 (n9 n10 B) gpdk090_resnsppoly l=segL w=segW
+    R8 (n8 n9 B) gpdk090_resnsppoly l=segL w=segW
+    R7 (n7 n8 B) gpdk090_resnsppoly l=segL w=segW
+    R6 (n6 n7 B) gpdk090_resnsppoly l=segL w=segW
+    R5 (n5 n6 B) gpdk090_resnsppoly l=segL w=segW
+    R4 (n4 n5 B) gpdk090_resnsppoly l=segL w=segW
+    R3 (n3 n4 B) gpdk090_resnsppoly l=segL w=segW
+    R2 (n2 n3 B) gpdk090_resnsppoly l=segL w=segW
+    R1 (n1 n2 B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_1
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_2 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R1 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_2
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: R_FB1
+// View name: schematic
+subckt R_FB1 IN OUT VDD
+    R2 (VDD net03 net3) resnsppoly_pcell_0 segL=5u segW=250n
+    R0 (VDD net7 IN) resnsppoly_pcell_1 segL=5u segW=250n
+    R1 (VDD net3 net7) resnsppoly_pcell_2 segL=5u segW=250n
+    R3 (VDD OUT net03) resnsppoly_pcell_0 segL=5u segW=250n
+ends R_FB1
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_3 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R9 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R8 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R7 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R6 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R5 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R4 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R3 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R2 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R1 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS MINUS B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_3
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_4 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R1 (n1 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_4
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: R_PTAT
+// View name: schematic
+subckt R_PTAT IN OUT VDD
+    RPTAT2 (VDD net12 net8) resnsppoly_pcell_0 segL=6.25u segW=500n
+    RPTAT3 (VDD OUT net12) resnsppoly_pcell_3 segL=6.25u segW=500n
+    RPTAT (VDD net7 IN) resnsppoly_pcell_4 segL=6.25u segW=500n
+    RPTAT1 (VDD net8 net7) resnsppoly_pcell_2 segL=6.25u segW=500n
+ends R_PTAT
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: Folded_Cascode_PMOS
+// View name: schematic
+subckt Folded_Cascode_PMOS VBN1 VDD VINN VINP VOUT VSS
+    M6 (net110 VBN1 VSS VSS) gpdk090_nmos2v w=(500n) l=5u as=150f ad=150f \
+        ps=1.6u pd=1.6u m=(6)*(1) simM=(6)*(1)
+    M4 (VOUT VBN2 net110 VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M5 (net109 VBN1 VSS VSS) gpdk090_nmos2v w=(500n) l=5u as=150f ad=150f \
+        ps=1.6u pd=1.6u m=(6)*(1) simM=(6)*(1)
+    M3 (net102 VBN2 net109 VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M17 (VBP2 VBN1 VSS VSS) gpdk090_nmos2v w=(500n) l=5u as=150f ad=150f \
+        ps=1.6u pd=1.6u m=(4)*(1) simM=(4)*(1)
+    M15 (VBN2 VBN2 net88 VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M15A (net88 VBN2 net87 VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(1)*(1) simM=(1)*(1)
+    M15B (net87 VBN2 VSS VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(1)*(1) simM=(1)*(1)
+    M12 (VBP1 VBN1 VSS VSS) gpdk090_nmos2v w=(500n) l=5u as=150f ad=150f \
+        ps=1.6u pd=1.6u m=(4)*(1) simM=(4)*(1)
+    M11 (VBN1 VBN1 VSS VSS) gpdk090_nmos2v w=(500n) l=5u as=150f ad=150f \
+        ps=1.6u pd=1.6u m=(4)*(1) simM=(4)*(1)
+    M8 (VOUT VBP2 net040 VDD) gpdk090_pmos2v w=(3u) l=5u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(2)*(1) simM=(2)*(1)
+    M10 (net040 net102 VDD VDD) gpdk090_pmos2v w=(500n) l=5u as=150f \
+        ad=150f ps=1.6u pd=1.6u m=(4)*(1) simM=(4)*(1)
+    M9 (net041 net102 VDD VDD) gpdk090_pmos2v w=(500n) l=5u as=150f \
+        ad=150f ps=1.6u pd=1.6u m=(4)*(1) simM=(4)*(1)
+    M7 (net102 VBP2 net041 VDD) gpdk090_pmos2v w=(3u) l=5u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(2)*(1) simM=(2)*(1)
+    M2 (net110 VINN net021 VDD) gpdk090_pmos2v w=(6u) l=1u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(4)*(1) simM=(4)*(1)
+    MB (net021 VBP1 VDD VDD) gpdk090_pmos2v w=(2u) l=5u as=600f ad=600f \
+        ps=4.6u pd=4.6u m=(2)*(1) simM=(2)*(1)
+    M1 (net109 VINP net021 VDD) gpdk090_pmos2v w=(6u) l=1u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(4)*(1) simM=(4)*(1)
+    M16A (net043 VBP2 net042 VDD) gpdk090_pmos2v w=(3u) l=5u as=900f \
+        ad=900f ps=6.6u pd=6.6u m=(1)*(1) simM=(1)*(1)
+    M16 (VBP2 VBP2 net043 VDD) gpdk090_pmos2v w=(3u) l=5u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(1)*(1) simM=(1)*(1)
+    M16B (net042 VBP2 net044 VDD) gpdk090_pmos2v w=(3u) l=5u as=900f \
+        ad=900f ps=6.6u pd=6.6u m=(1)*(1) simM=(1)*(1)
+    M16C (net044 VBP2 VDD VDD) gpdk090_pmos2v w=(3u) l=5u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(1)*(1) simM=(1)*(1)
+    M14 (VBN2 VBP1 VDD VDD) gpdk090_pmos2v w=(2u) l=5u as=600f ad=600f \
+        ps=4.6u pd=4.6u m=(2)*(1) simM=(2)*(1)
+    M13 (VBP1 VBP1 VDD VDD) gpdk090_pmos2v w=(2u) l=5u as=600f ad=600f \
+        ps=4.6u pd=4.6u m=(2)*(1) simM=(2)*(1)
+ends Folded_Cascode_PMOS
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_5 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R3 (n3 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R2 (n2 n3 B) gpdk090_resnsppoly l=segL w=segW
+    R1 (n1 n2 B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_5
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_6 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R26 (n26 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R25 (n25 n26 B) gpdk090_resnsppoly l=segL w=segW
+    R24 (n24 n25 B) gpdk090_resnsppoly l=segL w=segW
+    R23 (n23 n24 B) gpdk090_resnsppoly l=segL w=segW
+    R22 (n22 n23 B) gpdk090_resnsppoly l=segL w=segW
+    R21 (n21 n22 B) gpdk090_resnsppoly l=segL w=segW
+    R20 (n20 n21 B) gpdk090_resnsppoly l=segL w=segW
+    R19 (n19 n20 B) gpdk090_resnsppoly l=segL w=segW
+    R18 (n18 n19 B) gpdk090_resnsppoly l=segL w=segW
+    R17 (n17 n18 B) gpdk090_resnsppoly l=segL w=segW
+    R16 (n16 n17 B) gpdk090_resnsppoly l=segL w=segW
+    R15 (n15 n16 B) gpdk090_resnsppoly l=segL w=segW
+    R14 (n14 n15 B) gpdk090_resnsppoly l=segL w=segW
+    R13 (n13 n14 B) gpdk090_resnsppoly l=segL w=segW
+    R12 (n12 n13 B) gpdk090_resnsppoly l=segL w=segW
+    R11 (n11 n12 B) gpdk090_resnsppoly l=segL w=segW
+    R10 (n10 n11 B) gpdk090_resnsppoly l=segL w=segW
+    R9 (n9 n10 B) gpdk090_resnsppoly l=segL w=segW
+    R8 (n8 n9 B) gpdk090_resnsppoly l=segL w=segW
+    R7 (n7 n8 B) gpdk090_resnsppoly l=segL w=segW
+    R6 (n6 n7 B) gpdk090_resnsppoly l=segL w=segW
+    R5 (n5 n6 B) gpdk090_resnsppoly l=segL w=segW
+    R4 (n4 n5 B) gpdk090_resnsppoly l=segL w=segW
+    R3 (n3 n4 B) gpdk090_resnsppoly l=segL w=segW
+    R2 (n2 n3 B) gpdk090_resnsppoly l=segL w=segW
+    R1 (n1 n2 B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_6
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: OTA
+// View name: schematic
+subckt OTA IBIAS VDD VINN VINP VOUT VSS
+    M11 (VSS VSS VSS VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(4)*(1) simM=(4)*(1)
+    M10 (VSS VSS VSS VSS) gpdk090_nmos2v w=(1u) l=1u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(4)*(1) simM=(4)*(1)
+    M9 (VSS VSS VSS VSS) gpdk090_nmos2v w=(3u) l=1u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(4)*(1) simM=(4)*(1)
+    M8 (VOUT net100 VSS VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M2 (net98 VINP net95 VSS) gpdk090_nmos2v w=(3u) l=1u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(2)*(1) simM=(2)*(1)
+    MB (net95 IBIAS VSS VSS) gpdk090_nmos2v w=(1u) l=1u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(4)*(1) simM=(4)*(1)
+    M1 (net101 VINN net95 VSS) gpdk090_nmos2v w=(3u) l=1u as=900f ad=900f \
+        ps=6.6u pd=6.6u m=(2)*(1) simM=(2)*(1)
+    M7 (net100 net100 VSS VSS) gpdk090_nmos2v w=(1u) l=5u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M00 (IBIAS IBIAS VSS VSS) gpdk090_nmos2v w=(1u) l=1u as=300f ad=300f \
+        ps=2.6u pd=2.6u m=(2)*(1) simM=(2)*(1)
+    M0 (VDD VDD VDD VDD) gpdk090_pmos2v w=(2.5u) l=1u as=750f ad=750f \
+        ps=5.6u pd=5.6u m=(4)*(1) simM=(4)*(1)
+    M6 (VOUT net98 VDD VDD) gpdk090_pmos2v w=(2.5u) l=1u as=750f ad=750f \
+        ps=5.6u pd=5.6u m=(4)*(1) simM=(4)*(1)
+    M4 (net98 net98 VDD VDD) gpdk090_pmos2v w=(2.5u) l=1u as=750f ad=750f \
+        ps=5.6u pd=5.6u m=(4)*(1) simM=(4)*(1)
+    M3 (net101 net101 VDD VDD) gpdk090_pmos2v w=(2.5u) l=1u as=750f \
+        ad=750f ps=5.6u pd=5.6u m=(4)*(1) simM=(4)*(1)
+    M5 (net100 net101 VDD VDD) gpdk090_pmos2v w=(2.5u) l=1u as=750f \
+        ad=750f ps=5.6u pd=5.6u m=(4)*(1) simM=(4)*(1)
+ends OTA
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_01 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R49 (n49 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R48 (n48 n49 B) gpdk090_resnsppoly l=segL w=segW
+    R47 (n47 n48 B) gpdk090_resnsppoly l=segL w=segW
+    R46 (n46 n47 B) gpdk090_resnsppoly l=segL w=segW
+    R45 (n45 n46 B) gpdk090_resnsppoly l=segL w=segW
+    R44 (n44 n45 B) gpdk090_resnsppoly l=segL w=segW
+    R43 (n43 n44 B) gpdk090_resnsppoly l=segL w=segW
+    R42 (n42 n43 B) gpdk090_resnsppoly l=segL w=segW
+    R41 (n41 n42 B) gpdk090_resnsppoly l=segL w=segW
+    R40 (n40 n41 B) gpdk090_resnsppoly l=segL w=segW
+    R39 (n39 n40 B) gpdk090_resnsppoly l=segL w=segW
+    R38 (n38 n39 B) gpdk090_resnsppoly l=segL w=segW
+    R37 (n37 n38 B) gpdk090_resnsppoly l=segL w=segW
+    R36 (n36 n37 B) gpdk090_resnsppoly l=segL w=segW
+    R35 (n35 n36 B) gpdk090_resnsppoly l=segL w=segW
+    R34 (n34 n35 B) gpdk090_resnsppoly l=segL w=segW
+    R33 (n33 n34 B) gpdk090_resnsppoly l=segL w=segW
+    R32 (n32 n33 B) gpdk090_resnsppoly l=segL w=segW
+    R31 (n31 n32 B) gpdk090_resnsppoly l=segL w=segW
+    R30 (n30 n31 B) gpdk090_resnsppoly l=segL w=segW
+    R29 (n29 n30 B) gpdk090_resnsppoly l=segL w=segW
+    R28 (n28 n29 B) gpdk090_resnsppoly l=segL w=segW
+    R27 (n27 n28 B) gpdk090_resnsppoly l=segL w=segW
+    R26 (n26 n27 B) gpdk090_resnsppoly l=segL w=segW
+    R25 (n25 n26 B) gpdk090_resnsppoly l=segL w=segW
+    R24 (n24 n25 B) gpdk090_resnsppoly l=segL w=segW
+    R23 (n23 n24 B) gpdk090_resnsppoly l=segL w=segW
+    R22 (n22 n23 B) gpdk090_resnsppoly l=segL w=segW
+    R21 (n21 n22 B) gpdk090_resnsppoly l=segL w=segW
+    R20 (n20 n21 B) gpdk090_resnsppoly l=segL w=segW
+    R19 (n19 n20 B) gpdk090_resnsppoly l=segL w=segW
+    R18 (n18 n19 B) gpdk090_resnsppoly l=segL w=segW
+    R17 (n17 n18 B) gpdk090_resnsppoly l=segL w=segW
+    R16 (n16 n17 B) gpdk090_resnsppoly l=segL w=segW
+    R15 (n15 n16 B) gpdk090_resnsppoly l=segL w=segW
+    R14 (n14 n15 B) gpdk090_resnsppoly l=segL w=segW
+    R13 (n13 n14 B) gpdk090_resnsppoly l=segL w=segW
+    R12 (n12 n13 B) gpdk090_resnsppoly l=segL w=segW
+    R11 (n11 n12 B) gpdk090_resnsppoly l=segL w=segW
+    R10 (n10 n11 B) gpdk090_resnsppoly l=segL w=segW
+    R9 (n9 n10 B) gpdk090_resnsppoly l=segL w=segW
+    R8 (n8 n9 B) gpdk090_resnsppoly l=segL w=segW
+    R7 (n7 n8 B) gpdk090_resnsppoly l=segL w=segW
+    R6 (n6 n7 B) gpdk090_resnsppoly l=segL w=segW
+    R5 (n5 n6 B) gpdk090_resnsppoly l=segL w=segW
+    R4 (n4 n5 B) gpdk090_resnsppoly l=segL w=segW
+    R3 (n3 n4 B) gpdk090_resnsppoly l=segL w=segW
+    R2 (n2 n3 B) gpdk090_resnsppoly l=segL w=segW
+    R1 (n1 n2 B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_01
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: R_FB2
+// View name: schematic
+subckt R_FB2 IN OUT VDD
+    R0 (VDD OUT IN) resnsppoly_pcell_01 segL=5u segW=250n
+ends R_FB2
+// End of subcircuit definition.
+
+// Library name: gpdk090
+// Cell name: resnsppoly
+// View name: schematic
+subckt resnsppoly_pcell_23 B MINUS PLUS
+parameters segL=8u segW=1.5u
+    R37 (n37 MINUS B) gpdk090_resnsppoly l=segL w=segW
+    R36 (n36 n37 B) gpdk090_resnsppoly l=segL w=segW
+    R35 (n35 n36 B) gpdk090_resnsppoly l=segL w=segW
+    R34 (n34 n35 B) gpdk090_resnsppoly l=segL w=segW
+    R33 (n33 n34 B) gpdk090_resnsppoly l=segL w=segW
+    R32 (n32 n33 B) gpdk090_resnsppoly l=segL w=segW
+    R31 (n31 n32 B) gpdk090_resnsppoly l=segL w=segW
+    R30 (n30 n31 B) gpdk090_resnsppoly l=segL w=segW
+    R29 (n29 n30 B) gpdk090_resnsppoly l=segL w=segW
+    R28 (n28 n29 B) gpdk090_resnsppoly l=segL w=segW
+    R27 (n27 n28 B) gpdk090_resnsppoly l=segL w=segW
+    R26 (n26 n27 B) gpdk090_resnsppoly l=segL w=segW
+    R25 (n25 n26 B) gpdk090_resnsppoly l=segL w=segW
+    R24 (n24 n25 B) gpdk090_resnsppoly l=segL w=segW
+    R23 (n23 n24 B) gpdk090_resnsppoly l=segL w=segW
+    R22 (n22 n23 B) gpdk090_resnsppoly l=segL w=segW
+    R21 (n21 n22 B) gpdk090_resnsppoly l=segL w=segW
+    R20 (n20 n21 B) gpdk090_resnsppoly l=segL w=segW
+    R19 (n19 n20 B) gpdk090_resnsppoly l=segL w=segW
+    R18 (n18 n19 B) gpdk090_resnsppoly l=segL w=segW
+    R17 (n17 n18 B) gpdk090_resnsppoly l=segL w=segW
+    R16 (n16 n17 B) gpdk090_resnsppoly l=segL w=segW
+    R15 (n15 n16 B) gpdk090_resnsppoly l=segL w=segW
+    R14 (n14 n15 B) gpdk090_resnsppoly l=segL w=segW
+    R13 (n13 n14 B) gpdk090_resnsppoly l=segL w=segW
+    R12 (n12 n13 B) gpdk090_resnsppoly l=segL w=segW
+    R11 (n11 n12 B) gpdk090_resnsppoly l=segL w=segW
+    R10 (n10 n11 B) gpdk090_resnsppoly l=segL w=segW
+    R9 (n9 n10 B) gpdk090_resnsppoly l=segL w=segW
+    R8 (n8 n9 B) gpdk090_resnsppoly l=segL w=segW
+    R7 (n7 n8 B) gpdk090_resnsppoly l=segL w=segW
+    R6 (n6 n7 B) gpdk090_resnsppoly l=segL w=segW
+    R5 (n5 n6 B) gpdk090_resnsppoly l=segL w=segW
+    R4 (n4 n5 B) gpdk090_resnsppoly l=segL w=segW
+    R3 (n3 n4 B) gpdk090_resnsppoly l=segL w=segW
+    R2 (n2 n3 B) gpdk090_resnsppoly l=segL w=segW
+    R1 (n1 n2 B) gpdk090_resnsppoly l=segL w=segW
+    R0 (PLUS n1 B) gpdk090_resnsppoly l=segL w=segW
+ends resnsppoly_pcell_23
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: Beta_Multiplier
+// View name: schematic
+subckt Beta_Multiplier IBIAS_N IBIAS_P VDD VSS
+    R_PTAT (VDD VSS net63) resnsppoly_pcell_4 segL=24u segW=250n
+    R0 (VDD VG_S3 VDD) resnsppoly_pcell_23 segL=24u segW=250n
+    M0 (VSS VSS VSS VSS) gpdk090_nmos2v w=(1.5u) l=2u as=450f ad=450f \
+        ps=3.6u pd=3.6u m=(4)*(1) simM=(4)*(1)
+    M3 (net62 net58 net63 VSS) gpdk090_nmos2v w=(1.5u) l=2u as=450f \
+        ad=450f ps=3.6u pd=3.6u m=(8)*(1) simM=(8)*(1)
+    M1 (net58 net58 VSS VSS) gpdk090_nmos2v w=(1.5u) l=2u as=450f ad=450f \
+        ps=3.6u pd=3.6u m=(2)*(1) simM=(2)*(1)
+    MS1 (VG_S3 net58 VSS VSS) gpdk090_nmos2v w=(1.5u) l=2u as=450f ad=450f \
+        ps=3.6u pd=3.6u m=(6)*(1) simM=(6)*(1)
+    MS3 (net62 VG_S3 net58 VSS) gpdk090_nmos2v w=(1.5u) l=2u as=450f \
+        ad=450f ps=3.6u pd=3.6u m=(2)*(1) simM=(2)*(1)
+    MB1 (IBIAS_P net62 VDD VDD) gpdk090_pmos2v w=(6u) l=2u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(2)*(1) simM=(2)*(1)
+    MB2 (IBIAS_N net62 VDD VDD) gpdk090_pmos2v w=(6u) l=2u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(2)*(1) simM=(2)*(1)
+    M4 (net58 net62 VDD VDD) gpdk090_pmos2v w=(6u) l=2u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(2)*(1) simM=(2)*(1)
+    M2 (net62 net62 VDD VDD) gpdk090_pmos2v w=(6u) l=2u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(2)*(1) simM=(2)*(1)
+    M5 (VDD VDD VDD VDD) gpdk090_pmos2v w=(6u) l=2u as=1.8p ad=1.8p \
+        ps=12.6u pd=12.6u m=(4)*(1) simM=(4)*(1)
+ends Beta_Multiplier
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: BGR
+// View name: schematic
+subckt BGR VDD VREF VSS
+    I9 (net0151 VREF VDD) R_FB1
+    Q1 (VSS VSS E1 ) gpdk090_vpnp5 area=25.0 m=1
+    Q2 (VSS VSS E2 ) gpdk090_vpnp5 area=25.0 m=8
+    I8 (net0137 E2 VDD) R_PTAT
+    I5 (IBIAS_P VDD E1 net0137 net0136 VSS) Folded_Cascode_PMOS
+    R0 (VDD VG0_ST VDD) resnsppoly_pcell_1 segL=50u segW=250n
+    R3 (VDD net0142 VPRBG) resnsppoly_pcell_5 segL=50u segW=250n
+    R2 (VDD E1 VPRBG) resnsppoly_pcell_6 segL=6.25u segW=500n
+    R1 (VDD net0137 VPRBG) resnsppoly_pcell_6 segL=6.25u segW=500n
+    RF (VDD net0168 net0145) resnsppoly_pcell_4 segL=5u segW=250n
+    M2 (VPRBG net0136 VPRBG VPRBG) gpdk090_pmos2v w=(5u) l=5u m=(1)*(1) \
+        simM=(1)*(1)
+    I3 (IBIAS_N VDD net0142 net0151 net0145 VSS) OTA
+    I10 (VREF VSS VDD) R_FB2
+    I4 (IBIAS_N IBIAS_P VDD VSS) Beta_Multiplier
+    MBGR (VPRBG net0136 VDD VDD) gpdk090_pmos2v w=(5u) l=2u as=1.5p \
+        ad=1.5p ps=10.6u pd=10.6u m=(4)*(1) simM=(4)*(1)
+    M0 (net0151 net0145 VDD VDD) gpdk090_pmos2v w=(5u) l=2u as=1.5p \
+        ad=1.5p ps=10.6u pd=10.6u m=(6)*(1) simM=(6)*(1)
+    MS0 (VG0_ST VPRBG VSS VSS) gpdk090_nmos2v w=(5u) l=2u as=1.5p ad=1.5p \
+        ps=10.6u pd=10.6u m=(2)*(1) simM=(2)*(1)
+    MS1 (net0136 VG0_ST VSS VSS) gpdk090_nmos2v w=(5u) l=2u as=1.5p \
+        ad=1.5p ps=10.6u pd=10.6u m=(2)*(1) simM=(2)*(1)
+    M3 (VSS net0142 VSS VSS) gpdk090_nmos2v w=(10u) l=10u m=(1)*(1) \
+        simM=(1)*(1)
+    C3 (net0142 VSS) gpdk090_mimcap area=(10u)*(10u) perim=2*(10u)+2*(10u) \
+        m=1
+    CF (net0151 net0168) gpdk090_mimcap area=(15u)*(15u) \
+        perim=2*(15u)+2*(15u) m=5
+ends BGR
+// End of subcircuit definition.
+
+// Library name: BGR_HUST
+// Cell name: TEST
+// View name: schematic
+V0 (net4 0) vsource dc=vsup type=dc
+I0 (net4 OUT 0) BGR
+simulatorOptions options reltol=1e-3 vabstol=1e-6 iabstol=1e-12 temp=27 \
+    tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 maxnotes=5 maxwarns=5 \
+    digits=5 cols=80 pivrel=1e-3 sensfile="../psf/sens.output" \
+    checklimitdest=psf 
+save OUT
+saveOptions options save=selected
+supply_up dc hysteresis=no param=vsup start=0 stop=2 step=0.01 maxiters=200
+supply_down dc hysteresis=no param=vsup start=2 stop=0 step=0.01 maxiters=200
+temperature dc param=temp start=-50 stop=125 step=1 maxiters=200

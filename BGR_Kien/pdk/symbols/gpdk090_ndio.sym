@@ -1,0 +1,13 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=primitive format="@name @pinlist gpdk090_ndio area=@area pj=@pj" template="name=X1 area=7.5e-08 pj=0.0011"}
+V {}
+S {}
+E {}
+L 4 0 60 0 35 {}
+L 4 -10 35 10 35 {}
+L 4 0 20 0 -0 {}
+P 4 4 -10 20 10 20 0 35 -10 20 {fill=false}
+B 5 -2.5 -2.5 2.5 2.5 {name=PLUS dir=inout sim_pinnumber=1}
+B 5 -2.5 57.5 2.5 62.5 {name=MINUS dir=inout sim_pinnumber=2}
+T {@name} 10 -5 0 0 0.205 0.205 {layer=4}

@@ -1,0 +1,19 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=primitive format="@name @pinlist gpdk090_vpnp10 area=@area m=@m" template="name=Q1 area=1 m=1"}
+V {}
+S {}
+E {}
+L 4 0 -0 20 -0 {}
+L 4 20 15 20 -15 {}
+L 4 40 30 40 15 {}
+L 4 40 15 20 7 {}
+L 4 40 -30 40 -15 {}
+L 4 40 -15 20 -7 {}
+L 4 34 -19 31 -11 {}
+L 4 31 -11 40 -8 {}
+B 5 37.5 27.5 42.5 32.5 {name=C dir=inout sim_pinnumber=1}
+B 5 -2.5 -2.5 2.5 2.5 {name=B dir=inout sim_pinnumber=2}
+B 5 37.5 -32.5 42.5 -27.5 {name=E dir=inout sim_pinnumber=3}
+T {@name} 50 -35 0 0 0.205 0.205 {layer=4}
+T {A=@area / M=@m} 50 -18.2 0 0 0.185 0.185 {layer=4}

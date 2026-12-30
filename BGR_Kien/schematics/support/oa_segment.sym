@@ -1,0 +1,16 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=primitive format="@name @pinlist gpdk090_resnsppoly l=\{ @l \} w=\{ @w \}" template="name=XR1 l=6.25u w=500n"}
+V {}
+S {}
+E {}
+L 4 -40 0 -24 0 {}
+P 4 10 -24 0 -20 -7 -14 7 -8 -7 -2 7 4 -7 10 7 16 -7 22 7 26 0 {}
+L 4 26 0 40 0 {}
+L 4 0 15 0 30 {}
+L 4 -10 15 10 15 {}
+T {@name} 0 -35 0 0 0.23 0.23 {layer=4}
+T {@l / @w} 0 -20 0 0 0.18 0.18 {layer=4}
+B 5 -42.5 -2.5 -37.5 2.5 {name=PLUS dir=inout sim_pinnumber=1}
+B 5 37.5 -2.5 42.5 2.5 {name=MINUS dir=inout sim_pinnumber=2}
+B 5 -2.5 27.5 2.5 32.5 {name=B dir=inout sim_pinnumber=3}

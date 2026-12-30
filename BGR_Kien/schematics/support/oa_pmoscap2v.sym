@@ -1,0 +1,26 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=primitive format="@name @pinlist gpdk090_pmos2v w=@w l=@l m=@m as=@as ad=@ad ps=@ps pd=@pd" template="name=M1 w=5u l=2u m=1 as=1p ad=1p ps=1u pd=1u"}
+V {}
+S {}
+E {}
+L 4 -15 20 -15 15 {}
+L 4 -15 15 15 15 {}
+L 4 15 15 15 20 {}
+L 4 15 20 -15 20 {}
+L 4 0 15 0 20 {}
+L 4 0 45 0 60 {}
+L 4 -15 25 15 25 {}
+L 4 0 45 0 25 {}
+L 4 0 15 0 -0 {}
+L 4 15 25 15 45 {}
+L 4 15 45 -15 45 {}
+L 4 -15 45 -15 25 {}
+L 4 10 40 15 30 {}
+L 4 15 30 20 40 {}
+B 5 -2.5 57.5 2.5 62.5 {name=D dir=inout sim_pinnumber=1}
+B 5 -2.5 -2.5 2.5 2.5 {name=G dir=inout sim_pinnumber=2}
+B 5 -2.5 57.5 2.5 62.5 {name=S dir=inout sim_pinnumber=3}
+B 5 -2.5 57.5 2.5 62.5 {name=B dir=inout sim_pinnumber=4}
+T {@name} 21 3 0 0 0.205 0.205 {layer=4}
+T {@w / @l} 21 19.8 0 0 0.185 0.185 {layer=4}

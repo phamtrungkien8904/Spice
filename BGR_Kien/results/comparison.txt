@@ -1,0 +1,4 @@
+Vref vs. VDD | 201 points | max |delta| 23.78 µV at 1.9 | RMS 15.29 µV
+Vref vs. temperature | 176 points | max |delta| 28.53 µV at 77 | RMS 23.68 µV
+Vref at 2 V, 27 °C | ngspice 0.800134721 V | Spectre 0.800109904 V
+Box temperature coefficient | ngspice 10.9777 ppm/°C | Spectre 10.9607 ppm/°C

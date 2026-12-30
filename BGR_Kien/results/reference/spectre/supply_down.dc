@@ -1,0 +1,244 @@
+HEADER
+"PSFversion" "1.00"
+"simulator" "spectre"
+"version" "12.1.0.347.isr3"
+"date" "1:24:58 AM, Thur Dec 31, 2026"
+"design" "// Generated for: spectre"
+"analysis type" "dc"
+"analysis name" "supply_down"
+"analysis description" "DC Analysis `supply_down': vsup = (2 -> 0)"
+"xVecSorted" "unsorted"
+"tolerance.relative" 0.00100000
+"reltol" 0.00100000
+"abstol(V)" 1.00000e-06
+"abstol(I)" 1.00000e-12
+"temp" 27.0000
+"tnom" 27.0000
+"tempeffects" "all"
+"gmindc" 1.00000e-12
+TYPE
+"sweep" FLOAT DOUBLE PROP(
+"key" "sweep"
+)
+"Tau" FLOAT DOUBLE PROP(
+"units" "N*m"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Alpha" FLOAT DOUBLE PROP(
+"units" "rads/s^2"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Omega" FLOAT DOUBLE PROP(
+"units" "rads/s"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Theta" FLOAT DOUBLE PROP(
+"units" "rads"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"F" FLOAT DOUBLE PROP(
+"units" "N"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Imp" FLOAT DOUBLE PROP(
+"units" "m/s^3"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Acc" FLOAT DOUBLE PROP(
+"units" "m/s^2"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Vel" FLOAT DOUBLE PROP(
+"units" "m/s"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Pos" FLOAT DOUBLE PROP(
+"units" "m"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"Phi" FLOAT DOUBLE PROP(
+"units" "Wb"
+"key" "node"
+"tolerance" 1.00000e-09
+)
+"Q" FLOAT DOUBLE PROP(
+"units" "coul"
+"key" "node"
+"tolerance" 1.00000e-14
+)
+"V" FLOAT DOUBLE PROP(
+"units" "V"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"I" FLOAT DOUBLE PROP(
+"units" "A"
+"key" "branch"
+"tolerance" 1.00000e-12
+)
+"MMF" FLOAT DOUBLE PROP(
+"units" "A*turn"
+"key" "node"
+"tolerance" 1.00000e-12
+)
+"Wb" FLOAT DOUBLE PROP(
+"units" "Wb"
+"key" "node"
+"tolerance" 1.00000e-09
+)
+"Temp" FLOAT DOUBLE PROP(
+"units" "C"
+"key" "node"
+"tolerance" 0.000100000
+)
+"Pwr" FLOAT DOUBLE PROP(
+"units" "W"
+"key" "node"
+"tolerance" 1.00000e-09
+)
+"U" FLOAT DOUBLE PROP(
+"units" ""
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"V/Sec" FLOAT DOUBLE PROP(
+"units" "V/s"
+"key" "node"
+"tolerance" 0.000100000
+)
+"I/Sec" FLOAT DOUBLE PROP(
+"units" "A/s"
+"key" "node"
+"tolerance" 1.00000e-06
+)
+"1/Sec" FLOAT DOUBLE PROP(
+"units" "1/s"
+"key" "node"
+"tolerance" 0.000100000
+)
+"HOD" FLOAT DOUBLE PROP(
+"units" ""
+"key" "node"
+"tolerance" 0.0100000
+)
+SWEEP
+"vsup" "sweep" PROP(
+"sweep_direction" 0
+"plot" 0
+"grid" 1
+)
+TRACE
+"OUT" "V"
+VALUE
+"vsup" 2.000000000000000e+00
+"OUT" 8.001100721184976e-01
+"vsup" 1.960000000000000e+00
+"OUT" 7.999458146362566e-01
+"vsup" 1.920000000000000e+00
+"OUT" 7.997819319316533e-01
+"vsup" 1.880000000000000e+00
+"OUT" 7.996183597980367e-01
+"vsup" 1.840000000000000e+00
+"OUT" 7.994550355069467e-01
+"vsup" 1.800000000000000e+00
+"OUT" 7.992918976922234e-01
+"vsup" 1.760000000000000e+00
+"OUT" 7.991288863520259e-01
+"vsup" 1.720000000000000e+00
+"OUT" 7.989659428590439e-01
+"vsup" 1.680000000000000e+00
+"OUT" 7.988030099939727e-01
+"vsup" 1.640000000000000e+00
+"OUT" 7.986400320051257e-01
+"vsup" 1.600000000000000e+00
+"OUT" 7.984769546761059e-01
+"vsup" 1.560000000000000e+00
+"OUT" 7.983137253232816e-01
+"vsup" 1.520000000000000e+00
+"OUT" 7.981502924978081e-01
+"vsup" 1.480000000000000e+00
+"OUT" 7.979866046604576e-01
+"vsup" 1.440000000000000e+00
+"OUT" 7.978226063373440e-01
+"vsup" 1.399999999999999e+00
+"OUT" 7.976582236421509e-01
+"vsup" 1.359999999999999e+00
+"OUT" 7.974933148546571e-01
+"vsup" 1.319999999999999e+00
+"OUT" 7.973274508827995e-01
+"vsup" 1.279999999999999e+00
+"OUT" 7.971586669402781e-01
+"vsup" 1.239999999999999e+00
+"OUT" 7.969745403912012e-01
+"vsup" 1.199999999999999e+00
+"OUT" 7.966773446653966e-01
+"vsup" 1.159999999999999e+00
+"OUT" 7.870865137081515e-01
+"vsup" 1.119999999999999e+00
+"OUT" 7.601269326701948e-01
+"vsup" 1.079999999999999e+00
+"OUT" 7.327157094652551e-01
+"vsup" 1.039999999999999e+00
+"OUT" 7.051140304492570e-01
+"vsup" 9.999999999999991e-01
+"OUT" 6.773213633002765e-01
+"vsup" 9.599999999999991e-01
+"OUT" 6.492701374596169e-01
+"vsup" 9.199999999999990e-01
+"OUT" 6.208761210436843e-01
+"vsup" 8.799999999999990e-01
+"OUT" 5.926388202279788e-01
+"vsup" 8.399999999999990e-01
+"OUT" 5.656092372679785e-01
+"vsup" 7.999999999999989e-01
+"OUT" 5.389471794138753e-01
+"vsup" 7.599999999999989e-01
+"OUT" 5.122195979997208e-01
+"vsup" 7.199999999999989e-01
+"OUT" 4.853586458361777e-01
+"vsup" 6.799999999999988e-01
+"OUT" 4.582775844178160e-01
+"vsup" 6.399999999999988e-01
+"OUT" 4.304745413065530e-01
+"vsup" 5.999999999999988e-01
+"OUT" 3.995306887904261e-01
+"vsup" 5.599999999999987e-01
+"OUT" 3.626879491522270e-01
+"vsup" 5.199999999999987e-01
+"OUT" 3.275185736262617e-01
+"vsup" 4.799999999999987e-01
+"OUT" 2.961399593023230e-01
+"vsup" 4.399999999999987e-01
+"OUT" 2.611922280031517e-01
+"vsup" 3.999999999999987e-01
+"OUT" 1.878089300394461e-01
+"vsup" 3.599999999999988e-01
+"OUT" 6.849655273705886e-02
+"vsup" 3.199999999999988e-01
+"OUT" 2.125264594846498e-02
+"vsup" 2.799999999999988e-01
+"OUT" 5.553228265888141e-03
+"vsup" 2.399999999999988e-01
+"OUT" 1.153682985143732e-03
+"vsup" 1.999999999999988e-01
+"OUT" 1.960122956729760e-04
+"vsup" 1.599999999999988e-01
+"OUT" 2.849366038566581e-05
+"vsup" 1.199999999999988e-01
+"OUT" 3.167639504218176e-06
+"vsup" 7.999999999999877e-02
+"OUT" 3.257898851343200e-07
+"vsup" 3.999999999999877e-02
+"OUT" 8.329293698220553e-08
+"vsup" 0.000000000000000e+00
+"OUT" 1.358310712749842e-36
+END

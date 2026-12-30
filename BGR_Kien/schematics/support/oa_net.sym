@@ -1,0 +1,7 @@
+v {xschem version=3.4.6 file_version=1.2}
+G {}
+K {type=label format="*.alias @lab" template="name=p1 lab=net"}
+V {}
+S {}
+E {}
+B 5 -1 -1 1 1 {name=p dir=in}

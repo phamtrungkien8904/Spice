@@ -1,0 +1,5 @@
+.include "gpdk090_nmos2v.lib"
+.include "gpdk090_pmos2v.lib"
+.include "gpdk090_vpnp5.lib"
+.include "gpdk090_mimcap.lib"
+.include "gpdk090_resnsppoly.lib"
