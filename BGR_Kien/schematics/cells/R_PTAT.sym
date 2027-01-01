@@ -17,3 +17,5 @@ T {VDD} 14 50 0 0 0.228 0.228 {layer=4}
 B 5 27.5 7.5 32.5 12.5 {name=IN dir=inout sim_pinnumber=1}
 B 5 27.5 87.5 32.5 92.5 {name=OUT dir=inout sim_pinnumber=2}
 B 5 57.5 47.5 62.5 52.5 {name=VDD dir=inout sim_pinnumber=3}
+T {@name
+R_PTAT} -16 50 0 0 0.17 0.17 {layer=4 vcenter=true hcenter=true}

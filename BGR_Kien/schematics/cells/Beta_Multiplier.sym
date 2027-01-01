@@ -15,9 +15,10 @@ L 4 30 90 50 90 {}
 T {IBIAS_N} 56 90 0 0 0.228 0.228 {layer=4}
 L 4 30 140 50 140 {}
 T {IBIAS_P} 56 140 0 0 0.228 0.228 {layer=4}
-T {Beta Multiplier} 115 115 0 0 0.228 0.228 {layer=4}
 L 4 170 180 170 160 {}
 B 5 27.5 87.5 32.5 92.5 {name=IBIAS_N dir=out sim_pinnumber=1}
 B 5 27.5 137.5 32.5 142.5 {name=IBIAS_P dir=out sim_pinnumber=2}
 B 5 167.5 47.5 172.5 52.5 {name=VDD dir=inout sim_pinnumber=3}
 B 5 167.5 177.5 172.5 182.5 {name=VSS dir=inout sim_pinnumber=4}
+T {@name
+Beta Multiplier} 213 115 0 0 0.17 0.17 {layer=4 vcenter=true}

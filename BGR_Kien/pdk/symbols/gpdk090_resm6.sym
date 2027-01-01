@@ -17,5 +17,4 @@ P 4 5 -4 -4 4 -4 4 4 -4 4 -4 -4 {fill=false}
 P 4 5 -4 56 4 56 4 64 -4 64 -4 56 {fill=false}
 B 5 -2.5 -2.5 2.5 2.5 {name=PLUS dir=inout sim_pinnumber=1}
 B 5 -2.5 57.5 2.5 62.5 {name=MINUS dir=inout sim_pinnumber=2}
-T {@name} 10 -5 0 0 0.205 0.205 {layer=4}
-T {@l / @w} 10 11.8 0 0 0.185 0.185 {layer=4}
+T {tcleval([::gpdk090::resistor_annotation \{@name \} resm6])} 23 30 0 0 0.17 0.17 {layer=4 vcenter=true}

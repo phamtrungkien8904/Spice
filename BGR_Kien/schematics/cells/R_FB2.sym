@@ -17,3 +17,5 @@ L 4 60 20 50 20 {}
 B 5 27.5 -22.5 32.5 -17.5 {name=IN dir=inout sim_pinnumber=1}
 B 5 27.5 57.5 32.5 62.5 {name=OUT dir=inout sim_pinnumber=2}
 B 5 57.5 17.5 62.5 22.5 {name=VDD dir=inout sim_pinnumber=3}
+T {@name
+R_FB2} -16 20 0 0 0.17 0.17 {layer=4 vcenter=true hcenter=true}

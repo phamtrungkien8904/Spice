@@ -1,65 +1,65 @@
-cadence_cell,ngspice,model,cadence_views
-mimcap,model,mimcap,spectre auLvs layout auCdl hspiced ivpcell symbol2 symbol
-ndio,model,ndio,spectre auLvs layout ads auCdl ivpcell hspiceD symbol
-nmos1v,model,nmos1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmos1v_3,body tied to source,nmos1v,spectre auLvs layout auCdl hspiceD symbol2 symbol
-nmos1v_hvt,model,nmos1v_hvt,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmos1v_hvt_3,body tied to source,nmos1v_hvt,spectre auLvs layout auCdl hspiceD symbol2 symbol
-nmos1v_iso,model,nmos1v_iso,spectre auLvs layout ads auCdl ivpcell hspiceD symbol
-nmos1v_nat,model,nmos1v_nat,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmos2v,model,nmos2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmos2v_3,body tied to source,nmos2v,spectre auLvs layout auCdl hspiceD symbol2 symbol
-nmos2v_nat,model,nmos2v_nat,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmoscap1v,model,nmoscap1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmoscap1v3,shared nominal model,nmoscap1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmoscap2v,model,nmoscap2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-nmoscap2v3,shared nominal model,nmoscap2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-npn,model,npn,spectre auLvs layout auCdl ivpcell hspiceD symbol2 symbol
-pdio,model,pdio,spectre auLvs layout ads auCdl ivpcell hspiceD symbol
-pmos1v,model,pmos1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmos1v_3,body tied to source,pmos1v,spectre auLvs layout auCdl hspiceD symbol2 symbol
-pmos1v_hvt,model,pmos1v_hvt,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmos1v_hvt_3,body tied to source,pmos1v_hvt,spectre auLvs layout auCdl hspiceD symbol2 symbol
-pmos2v,model,pmos2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmos2v_3,body tied to source,pmos2v,spectre auLvs layout auCdl hspiceD symbol2 symbol
-pmoscap1v,model,pmoscap1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmoscap1v3,shared nominal model,pmoscap1v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmoscap2v,model,pmoscap2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pmoscap2v3,shared nominal model,pmoscap2v,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-pnp,model,pnp,spectre auLvs layout auCdl ivpcell hspiceD symbol2 symbol
-primRes2,symbol only,,spectre ads hspiceD symbol
-primRes3,symbol only,,spectre ads hspiceD symbol
-primRes3_inh_n,symbol only,,spectre hspiceD symbol
-primRes3_inh_p,symbol only,,spectre hspiceD symbol
-resm1,model,resm1,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm2,model,resm2,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm3,model,resm3,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm4,model,resm4,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm5,model,resm5,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm6,model,resm6,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm7,model,resm7,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm8,model,resm8,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resm9,model,resm9,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnsndiff,model,resnsndiff,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnsndiff_2,DC approximation,resnsndiff,auLvs layout schematic auCdl symbol
-resnsnpoly,model,resnsnpoly,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnsnpoly_2,DC approximation,resnsnpoly,auLvs layout schematic auCdl symbol
-resnspdiff,model,resnspdiff,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnspdiff_2,DC approximation,resnspdiff,auLvs layout schematic auCdl symbol
-resnsppoly,model,resnsppoly,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnsppoly_2,DC approximation,resnsppoly,auLvs layout schematic auCdl symbol
-resnwoxide,DC approximation,resnwoxide,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnwoxide_2,DC approximation,resnwoxide,auLvs layout schematic auCdl symbol
-resnwsti,DC approximation,resnwsti,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resnwsti_2,DC approximation,resnwsti,auLvs layout schematic auCdl symbol
-ressndiff,model,ressndiff,auLvs layout schematic auCdl ivpcell symbol2 symbol
-ressndiff_2,DC approximation,ressndiff,auLvs layout schematic auCdl symbol
-ressnpoly,model,ressnpoly,auLvs layout schematic auCdl ivpcell symbol2 symbol
-ressnpoly_2,DC approximation,ressnpoly,auLvs layout schematic auCdl symbol
-resspdiff,model,resspdiff,auLvs layout schematic auCdl ivpcell symbol2 symbol
-resspdiff_2,DC approximation,resspdiff,auLvs layout schematic auCdl symbol
-ressppoly,model,ressppoly,auLvs layout schematic auCdl ivpcell symbol2 symbol
-ressppoly_2,DC approximation,ressppoly,auLvs layout schematic auCdl symbol
-vpnp10,model,vpnp10,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-vpnp2,model,vpnp2,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
-vpnp5,model,vpnp5,spectre auLvs layout ads auCdl ivpcell hspiceD symbol2 symbol
+cell,ngspice,model
+mimcap,model,mimcap
+ndio,model,ndio
+nmos1v,model,nmos1v
+nmos1v_3,body tied to source,nmos1v
+nmos1v_hvt,model,nmos1v_hvt
+nmos1v_hvt_3,body tied to source,nmos1v_hvt
+nmos1v_iso,model,nmos1v_iso
+nmos1v_nat,model,nmos1v_nat
+nmos2v,model,nmos2v
+nmos2v_3,body tied to source,nmos2v
+nmos2v_nat,model,nmos2v_nat
+nmoscap1v,model,nmoscap1v
+nmoscap1v3,shared nominal model,nmoscap1v
+nmoscap2v,model,nmoscap2v
+nmoscap2v3,shared nominal model,nmoscap2v
+npn,model,npn
+pdio,model,pdio
+pmos1v,model,pmos1v
+pmos1v_3,body tied to source,pmos1v
+pmos1v_hvt,model,pmos1v_hvt
+pmos1v_hvt_3,body tied to source,pmos1v_hvt
+pmos2v,model,pmos2v
+pmos2v_3,body tied to source,pmos2v
+pmoscap1v,model,pmoscap1v
+pmoscap1v3,shared nominal model,pmoscap1v
+pmoscap2v,model,pmoscap2v
+pmoscap2v3,shared nominal model,pmoscap2v
+pnp,model,pnp
+primRes2,symbol only,
+primRes3,symbol only,
+primRes3_inh_n,symbol only,
+primRes3_inh_p,symbol only,
+resm1,model,resm1
+resm2,model,resm2
+resm3,model,resm3
+resm4,model,resm4
+resm5,model,resm5
+resm6,model,resm6
+resm7,model,resm7
+resm8,model,resm8
+resm9,model,resm9
+resnsndiff,model,resnsndiff
+resnsndiff_2,DC approximation,resnsndiff
+resnsnpoly,model,resnsnpoly
+resnsnpoly_2,DC approximation,resnsnpoly
+resnspdiff,model,resnspdiff
+resnspdiff_2,DC approximation,resnspdiff
+resnsppoly,model,resnsppoly
+resnsppoly_2,DC approximation,resnsppoly
+resnwoxide,DC approximation,resnwoxide
+resnwoxide_2,DC approximation,resnwoxide
+resnwsti,DC approximation,resnwsti
+resnwsti_2,DC approximation,resnwsti
+ressndiff,model,ressndiff
+ressndiff_2,DC approximation,ressndiff
+ressnpoly,model,ressnpoly
+ressnpoly_2,DC approximation,ressnpoly
+resspdiff,model,resspdiff
+resspdiff_2,DC approximation,resspdiff
+ressppoly,model,ressppoly
+ressppoly_2,DC approximation,ressppoly
+vpnp10,model,vpnp10
+vpnp2,model,vpnp2
+vpnp5,model,vpnp5

@@ -1,0 +1,19 @@
+
+.subckt OTA IBIAS VDD VINN VINP VOUT VSS
+*.PININFO VINP:I VINN:I IBIAS:I VOUT:O VSS:B VDD:B
+M11 VSS VSS VSS VSS gpdk090_nmos2v w=1u l=5u m=4 as=300f ad=300f ps=2.6u pd=2.6u
+M10 VSS VSS VSS VSS gpdk090_nmos2v w=1u l=1u m=4 as=300f ad=300f ps=2.6u pd=2.6u
+M9 VSS VSS VSS VSS gpdk090_nmos2v w=3u l=1u m=4 as=900f ad=900f ps=6.6u pd=6.6u
+M8 VOUT net100 VSS VSS gpdk090_nmos2v w=1u l=5u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M2 net98 VINP net95 VSS gpdk090_nmos2v w=3u l=1u m=2 as=900f ad=900f ps=6.6u pd=6.6u
+MB net95 IBIAS VSS VSS gpdk090_nmos2v w=1u l=1u m=4 as=300f ad=300f ps=2.6u pd=2.6u
+M1 net101 VINN net95 VSS gpdk090_nmos2v w=3u l=1u m=2 as=900f ad=900f ps=6.6u pd=6.6u
+M7 net100 net100 VSS VSS gpdk090_nmos2v w=1u l=5u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M00 IBIAS IBIAS VSS VSS gpdk090_nmos2v w=1u l=1u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M0 VDD VDD VDD VDD gpdk090_pmos2v w=2.5u l=1u m=4 as=750f ad=750f ps=5.6u pd=5.6u
+M6 VOUT net98 VDD VDD gpdk090_pmos2v w=2.5u l=1u m=4 as=750f ad=750f ps=5.6u pd=5.6u
+M4 net98 net98 VDD VDD gpdk090_pmos2v w=2.5u l=1u m=4 as=750f ad=750f ps=5.6u pd=5.6u
+M3 net101 net101 VDD VDD gpdk090_pmos2v w=2.5u l=1u m=4 as=750f ad=750f ps=5.6u pd=5.6u
+M5 net100 net101 VDD VDD gpdk090_pmos2v w=2.5u l=1u m=4 as=750f ad=750f ps=5.6u pd=5.6u
+.ends
+

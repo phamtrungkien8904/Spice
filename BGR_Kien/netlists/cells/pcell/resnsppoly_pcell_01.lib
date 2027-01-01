@@ -1,0 +1,55 @@
+
+.subckt resnsppoly_pcell_01 B MINUS PLUS  segL=8u segW=1.5u
+*.PININFO B:B MINUS:B PLUS:B
+XR0 PLUS net1 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR1 net1 net2 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR2 net2 net3 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR3 net3 net4 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR4 net4 net5 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR5 net5 net6 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR6 net6 net7 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR7 net7 n8 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR8 n8 net8 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR9 net8 net9 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR10 net9 net10 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR11 net10 net11 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR12 net11 net12 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR13 net12 net13 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR14 net13 net14 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR15 net14 n16 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR16 n16 net15 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR17 net15 net16 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR18 net16 net17 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR19 net17 net18 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR20 net18 net19 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR21 net19 net20 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR22 net20 net21 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR23 net21 n24 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR24 n24 net22 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR25 net22 net23 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR26 net23 net24 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR27 net24 net25 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR28 net25 net26 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR29 net26 net27 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR30 net27 net28 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR31 net28 n32 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR32 n32 net29 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR33 net29 net30 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR34 net30 net31 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR35 net31 net32 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR36 net32 net33 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR37 net33 net34 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR38 net34 net35 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR39 net35 n40 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR40 n40 net36 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR41 net36 net37 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR42 net37 net38 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR43 net38 net39 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR44 net39 net40 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR45 net40 net41 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR46 net41 net42 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR47 net42 n48 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR48 n48 net43 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR49 net43 MINUS B gpdk090_resnsppoly l={ segL } w={ segW }
+.ends
+

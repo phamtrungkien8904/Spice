@@ -35,5 +35,5 @@ L 4 0 40 0 60 {}
 L 4 3 35 -3 35 {}
 B 5 -2.5 -2.5 2.5 2.5 {name=PLUS dir=inout sim_pinnumber=1}
 B 5 -2.5 57.5 2.5 62.5 {name=MINUS dir=inout sim_pinnumber=2}
-T {@name} 5 10 0 0 0.205 0.205 {layer=4}
-T {@value} 5 26.8 0 0 0.185 0.185 {layer=4}
+T {@name
+DC=@value} 24 30 0 0 0.17 0.17 {layer=4 vcenter=true}

@@ -16,5 +16,8 @@ L 4 40 15 40 30 {}
 B 5 37.5 -32.5 42.5 -27.5 {name=D dir=inout sim_pinnumber=1}
 B 5 -2.5 -2.5 2.5 2.5 {name=G dir=inout sim_pinnumber=2}
 B 5 37.5 27.5 42.5 32.5 {name=S dir=inout sim_pinnumber=3}
-T {@name} 50 -35 0 0 0.205 0.205 {layer=4}
-T {@w / @l / @m} 50 -18.2 0 0 0.185 0.185 {layer=4}
+T {@name  nmos1v_3
+W=@w
+
+L=@l
+M=@m} 64 0 0 0 0.17 0.17 {layer=4 vcenter=true}

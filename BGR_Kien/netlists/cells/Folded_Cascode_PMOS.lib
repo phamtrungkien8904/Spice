@@ -1,0 +1,28 @@
+
+.subckt Folded_Cascode_PMOS VBN1 VDD VINN VINP VOUT VSS
+*.PININFO VSS:B VDD:B VINN:I VINP:I VBN1:I VOUT:O
+M6 net110 VBN1 VSS VSS gpdk090_nmos2v w=500n l=5u m=6 as=150f ad=150f ps=1.6u pd=1.6u
+M4 VOUT VBN2 net110 VSS gpdk090_nmos2v w=1u l=5u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M5 net109 VBN1 VSS VSS gpdk090_nmos2v w=500n l=5u m=6 as=150f ad=150f ps=1.6u pd=1.6u
+M3 net102 VBN2 net109 VSS gpdk090_nmos2v w=1u l=5u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M17 VBP2 VBN1 VSS VSS gpdk090_nmos2v w=500n l=5u m=4 as=150f ad=150f ps=1.6u pd=1.6u
+M15 VBN2 VBN2 net88 VSS gpdk090_nmos2v w=1u l=5u m=2 as=300f ad=300f ps=2.6u pd=2.6u
+M15A net88 VBN2 net87 VSS gpdk090_nmos2v w=1u l=5u m=1 as=300f ad=300f ps=2.6u pd=2.6u
+M15B net87 VBN2 VSS VSS gpdk090_nmos2v w=1u l=5u m=1 as=300f ad=300f ps=2.6u pd=2.6u
+M12 VBP1 VBN1 VSS VSS gpdk090_nmos2v w=500n l=5u m=4 as=150f ad=150f ps=1.6u pd=1.6u
+M11 VBN1 VBN1 VSS VSS gpdk090_nmos2v w=500n l=5u m=4 as=150f ad=150f ps=1.6u pd=1.6u
+M8 VOUT VBP2 net040 VDD gpdk090_pmos2v w=3u l=5u m=2 as=900f ad=900f ps=6.6u pd=6.6u
+M10 net040 net102 VDD VDD gpdk090_pmos2v w=500n l=5u m=4 as=150f ad=150f ps=1.6u pd=1.6u
+M9 net041 net102 VDD VDD gpdk090_pmos2v w=500n l=5u m=4 as=150f ad=150f ps=1.6u pd=1.6u
+M7 net102 VBP2 net041 VDD gpdk090_pmos2v w=3u l=5u m=2 as=900f ad=900f ps=6.6u pd=6.6u
+M2 net110 VINN net021 VDD gpdk090_pmos2v w=6u l=1u m=4 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+MB net021 VBP1 VDD VDD gpdk090_pmos2v w=2u l=5u m=2 as=600f ad=600f ps=4.6u pd=4.6u
+M1 net109 VINP net021 VDD gpdk090_pmos2v w=6u l=1u m=4 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+M16A net043 VBP2 net042 VDD gpdk090_pmos2v w=3u l=5u m=1 as=900f ad=900f ps=6.6u pd=6.6u
+M16 VBP2 VBP2 net043 VDD gpdk090_pmos2v w=3u l=5u m=1 as=900f ad=900f ps=6.6u pd=6.6u
+M16B net042 VBP2 net044 VDD gpdk090_pmos2v w=3u l=5u m=1 as=900f ad=900f ps=6.6u pd=6.6u
+M16C net044 VBP2 VDD VDD gpdk090_pmos2v w=3u l=5u m=1 as=900f ad=900f ps=6.6u pd=6.6u
+M14 VBN2 VBP1 VDD VDD gpdk090_pmos2v w=2u l=5u m=2 as=600f ad=600f ps=4.6u pd=4.6u
+M13 VBP1 VBP1 VDD VDD gpdk090_pmos2v w=2u l=5u m=2 as=600f ad=600f ps=4.6u pd=4.6u
+.ends
+

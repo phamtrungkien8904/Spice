@@ -1,0 +1,9 @@
+
+.subckt R_FB1 IN OUT VDD
+*.PININFO OUT:B IN:B VDD:B
+XR2 VDD net03 net3 resnsppoly_pcell_0 segL=5u segW=250n
+XR0 VDD net7 IN resnsppoly_pcell_1 segL=5u segW=250n
+XR1 VDD net3 net7 resnsppoly_pcell_2 segL=5u segW=250n
+XR3 VDD OUT net03 resnsppoly_pcell_0 segL=5u segW=250n
+.ends
+

@@ -3,3 +3,4 @@ set XSCHEM_LIBRARY_PATH "$project_dir:$XSCHEM_SHAREDIR/xschem_library"
 set netlist_dir [file join $project_dir netlists]
 set netlist_type spice
 set cadsnap 5
+source [file join $project_dir pdk annotations.tcl]

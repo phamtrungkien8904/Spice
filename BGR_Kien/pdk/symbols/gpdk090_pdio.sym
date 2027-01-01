@@ -10,4 +10,6 @@ L 4 0 20 0 -0 {}
 P 4 4 -10 20 10 20 0 35 -10 20 {fill=false}
 B 5 -2.5 -2.5 2.5 2.5 {name=PLUS dir=inout sim_pinnumber=1}
 B 5 -2.5 57.5 2.5 62.5 {name=MINUS dir=inout sim_pinnumber=2}
-T {@name} 10 -5 0 0 0.205 0.205 {layer=4}
+T {@name  pdio
+Area=@area
+PJ=@pj} 24 30 0 0 0.17 0.17 {layer=4 vcenter=true}

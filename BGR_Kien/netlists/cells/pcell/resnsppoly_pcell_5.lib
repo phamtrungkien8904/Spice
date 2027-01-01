@@ -1,0 +1,9 @@
+
+.subckt resnsppoly_pcell_5 B MINUS PLUS  segL=8u segW=1.5u
+*.PININFO B:B MINUS:B PLUS:B
+XR0 PLUS net1 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR1 net1 net2 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR2 net2 net3 B gpdk090_resnsppoly l={ segL } w={ segW }
+XR3 net3 MINUS B gpdk090_resnsppoly l={ segL } w={ segW }
+.ends
+

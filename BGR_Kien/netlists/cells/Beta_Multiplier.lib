@@ -1,0 +1,17 @@
+
+.subckt Beta_Multiplier IBIAS_N IBIAS_P VDD VSS
+*.PININFO IBIAS_P:O IBIAS_N:O VSS:B VDD:B
+XR_PTAT VDD VSS net63 resnsppoly_pcell_4 segL=24u segW=250n
+XR0 VDD VG_S3 VDD resnsppoly_pcell_23 segL=24u segW=250n
+M0 VSS VSS VSS VSS gpdk090_nmos2v w=1.5u l=2u m=4 as=450f ad=450f ps=3.6u pd=3.6u
+M3 net62 net58 net63 VSS gpdk090_nmos2v w=1.5u l=2u m=8 as=450f ad=450f ps=3.6u pd=3.6u
+M1 net58 net58 VSS VSS gpdk090_nmos2v w=1.5u l=2u m=2 as=450f ad=450f ps=3.6u pd=3.6u
+MS1 VG_S3 net58 VSS VSS gpdk090_nmos2v w=1.5u l=2u m=6 as=450f ad=450f ps=3.6u pd=3.6u
+MS3 net62 VG_S3 net58 VSS gpdk090_nmos2v w=1.5u l=2u m=2 as=450f ad=450f ps=3.6u pd=3.6u
+MB1 IBIAS_P net62 VDD VDD gpdk090_pmos2v w=6u l=2u m=2 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+MB2 IBIAS_N net62 VDD VDD gpdk090_pmos2v w=6u l=2u m=2 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+M4 net58 net62 VDD VDD gpdk090_pmos2v w=6u l=2u m=2 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+M2 net62 net62 VDD VDD gpdk090_pmos2v w=6u l=2u m=2 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+M5 VDD VDD VDD VDD gpdk090_pmos2v w=6u l=2u m=4 as=1.8p ad=1.8p ps=12.6u pd=12.6u
+.ends
+

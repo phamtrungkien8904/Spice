@@ -1,0 +1,9 @@
+
+.subckt R_PTAT IN OUT VDD
+*.PININFO IN:B OUT:B VDD:B
+XRPTAT2 VDD net12 net8 resnsppoly_pcell_0 segL=6.25u segW=500n
+XRPTAT3 VDD OUT net12 resnsppoly_pcell_3 segL=6.25u segW=500n
+XRPTAT VDD net7 IN resnsppoly_pcell_4 segL=6.25u segW=500n
+XRPTAT1 VDD net8 net7 resnsppoly_pcell_2 segL=6.25u segW=500n
+.ends
+
